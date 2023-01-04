@@ -27,4 +27,4 @@ npm install @ansible/ansible-ui-framework
    - [PageTable](./PageTable) for tables
    - [PageForm](./PageForm) for forms
    - [PageDetails](./PageDetails) for details
-   - [PageTabs](./PageTabs) for pages that need tabbed content
+   - [PageTabs](./PageTabs) for tabs
