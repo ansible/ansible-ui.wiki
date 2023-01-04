@@ -62,11 +62,7 @@ The validate function can return a promise for asynchronous validation.
 />
 ```
 
-### Validation error messages
-
-The framework has built in messages for standard validation.
-
-#### Default error messages
+### Default error messages
 
 Example: PageFormTextInput with a label of "Organization name"
     
@@ -76,7 +72,7 @@ Example: PageFormTextInput with a label of "Organization name"
 | maxLength | Organization name cannot be greater than 100 characters.
 | minLength | Organization name must be at least 10 characters.
 
-#### Custom error messages
+### Custom error messages
 
 Custom error messages can be provided by providing an object with a `value` and `message`.
 
