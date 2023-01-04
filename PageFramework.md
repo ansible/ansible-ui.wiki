@@ -1,0 +1,1 @@
+This component adds the state management needed by the framework.
