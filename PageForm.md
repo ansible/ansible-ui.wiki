@@ -27,7 +27,7 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
   isRequired
   minLength={10}
   maxLength={100}
-  pattern={/^startsWith/}
+  pattern={{ value: /^abc/, message: "... must start with 'abc'" }}
   validate={(value:string) => "some error string"}
 />
 ```
@@ -51,10 +51,7 @@ The validate function can return a promise for asynchronous validation.
 ```tsx
 <PageFormTextInput
   ...
-  isRequired={{ value: true, message: "Some message" }}
-  minLength={{ value: 10, message: "Some message" }}
-  maxLength={{ value: 100, message: "Some message" }}
-  validate={async (value:string) => {
+  validate={async (value: string) => {
     try{
       const response = await fetch(...)
       if(response.status === 404) return "Not found"
@@ -89,7 +86,6 @@ Custom error messages can be provided by providing an object with a `value` and 
   isRequired={{ value: true, message: "Some message" }}
   minLength={{ value: 10, message: "Some message" }}
   maxLength={{ value: 100, message: "Some message" }}
-  pattern={/^startsWith/}
 />
 ```
 
