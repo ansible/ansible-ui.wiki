@@ -32,6 +32,21 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
 />
 ```
 
+### PageFormTextArea
+
+```tsx
+<PageFormTextArea
+  name="description"
+  label="Description"              
+  placeholder="Enter description"
+  isRequired
+  minLength={10}
+  maxLength={100}
+  pattern={{ value: /^abc/, message: "... must start with 'abc'" }}
+  validate={(value:string) => "some error string"}
+/>
+```
+
 ## Validation
 
 | Prop | Type | Description
