@@ -1,5 +1,18 @@
 ## Inputs
 
+### Getting Started
+
+```tsx
+<Page>
+  <PageLayout>
+    <PageHeader />
+    <PageForm>
+      ... Inputs ...
+    </PageForm>
+  </PageLayout>
+</Page>
+```
+
 ### PageFormTextInput
 
 ```tsx
