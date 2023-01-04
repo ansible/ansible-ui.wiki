@@ -10,12 +10,6 @@ This framework:
 
 There is an [Ansible UI Framework Demo](https://github.com/jamestalton/ansible-ui-framework-demo) repo showing an example of using the framework.
 
-## Guides
-
-- [PageForm Guide](PageForm-Guide)
-- [PageTable Guide](PageTable-Guide)
-
-
 ## Getting Started
 
 ### Install the NPM package
