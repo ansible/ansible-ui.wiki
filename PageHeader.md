@@ -10,6 +10,7 @@ The [PageHeader](https://github.com/ansible/ansible-ui/components/PageHeader.md)
 | controls       | `ReactNode`    | Support for extra page controls. Placed at the top right of the header. |
 | headerActions  | `ReactNode`    | The actions for the page. Placed at the bottom right of the header. |
 
+```tsx
 <Page>
   <PageLayout>
     <PageHeader
