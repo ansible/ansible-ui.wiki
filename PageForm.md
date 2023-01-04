@@ -68,7 +68,7 @@ The framework has built in messages for standard validation.
 
 #### Default error messages
 
-PageFormTextInput with a label of "Organization name"
+Example: PageFormTextInput with a label of "Organization name"
     
 | Prop | Error message
 | --- | ---
