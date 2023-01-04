@@ -50,7 +50,6 @@ The validate function can return a promise for asynchronous validation.
 
 ```tsx
 <PageFormTextInput
-  ...
   validate={async (value: string) => {
     try{
       const response = await fetch(...)
@@ -59,6 +58,7 @@ The validate function can return a promise for asynchronous validation.
        return error?.message ?? "Unknown error"
     }
   }}
+  ...
 />
 ```
 
@@ -82,10 +82,10 @@ Custom error messages can be provided by providing an object with a `value` and 
 
 ```tsx
 <PageFormTextInput
-  ...
   isRequired={{ value: true, message: "Some message" }}
   minLength={{ value: 10, message: "Some message" }}
   maxLength={{ value: 100, message: "Some message" }}
+  ...
 />
 ```
 
