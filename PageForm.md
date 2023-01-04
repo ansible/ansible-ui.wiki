@@ -27,7 +27,7 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
   isRequired
   minLength={10}
   maxLength={100}
-  pattern={{ value: /^abc/, message: "... must start with 'abc'" }}
+  pattern={{ value: /^abc/, message: "Name must start with 'abc'" }}
   validate={(value:string) => "some error string"}
 />
 ```
@@ -42,7 +42,7 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
   isRequired
   minLength={10}
   maxLength={100}
-  pattern={{ value: /^abc/, message: "... must start with 'abc'" }}
+  pattern={{ value: /^abc/, message: "Description must start with 'abc'" }}
   validate={(value:string) => "some error string"}
 />
 ```
