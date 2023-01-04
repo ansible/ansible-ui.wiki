@@ -1,7 +1,3 @@
-[Ansible UI Framework](../Framework.md) ▸ [Components](../Components.md) ▸ PageHeader
-
-# PageHeader
-
 PageHeader enables the responsive layout of the header.
 
 | Param          | Type           | Description                       |
