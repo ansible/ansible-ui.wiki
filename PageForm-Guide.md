@@ -9,7 +9,9 @@ The standard layout for creating a page with a form:
   <PageLayout>
     <PageHeader />
     <PageForm>
-      ... Inputs ...
+      <PageFormInput />
+      <PageFormInput />
+      <PageFormInput />
     </PageForm>
   </PageLayout>
 </Page>
