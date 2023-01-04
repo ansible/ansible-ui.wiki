@@ -7,12 +7,9 @@ The [PageHeader](https://github.com/ansible/ansible-ui/components/PageHeader.md)
 | titleHelpTitle | `string`       | The title of help popover.        |
 | titleHelp      | `ReactNode`    | The content for the help popover. |
 | description    | `string`       | The description of the page.      |
-| controls       | `ReactNode`    | Support for extra page controls.  |
-| headerActions  | `ReactNode`    | The actions for the page.         |
+| controls       | `ReactNode`    | Support for extra page controls. Placed at the top right of the header. |
+| headerActions  | `ReactNode`    | The actions for the page. Placed at the bottom right of the header. |
 
-**Example**
-
-```tsx
 <Page>
   <PageLayout>
     <PageHeader
@@ -21,7 +18,7 @@ The [PageHeader](https://github.com/ansible/ansible-ui/components/PageHeader.md)
       description='Page description'
       headerActions={<TypedActions actions={actions} />}
     />
-    <PageBody />...</PageBody>
+    ...
   </PageLayout>
 <Page>
 ```
