@@ -1,5 +1,3 @@
-# Ansible UI Framework
-
 A framework for building applications using [PatternFly](https://www.patternfly.org).
 
 - [Getting Started](guides/GettingStarted.md)
