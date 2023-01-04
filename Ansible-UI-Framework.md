@@ -1,9 +1,5 @@
 A framework for building applications using [PatternFly](https://www.patternfly.org).
 
-## Guides
-
-- [PageTable Guide](PageTable-Guide)
-
 While PatternFly provides the building blocks and guidance on building applications, PatternFly does not tie together those building blocks and manage the needed state for the developer. This framework adds state management and abstractions for common patterns of application development.
 
 This framework:
@@ -14,9 +10,15 @@ This framework:
 
 There is an [Ansible UI Framework Demo](https://github.com/jamestalton/ansible-ui-framework-demo) repo showing an example of using the framework.
 
-# Getting Started
+## Guides
 
-## Install the NPM package
+- [PageForm Guide](PageForm-Guide)
+- [PageTable Guide](PageTable-Guide)
+
+
+## Getting Started
+
+### Install the NPM package
 
 NPM Package: [@ansible/ansible-ui-framework](https://www.npmjs.com/package/@ansible/ansible-ui-framework)
 
@@ -24,15 +26,15 @@ NPM Package: [@ansible/ansible-ui-framework](https://www.npmjs.com/package/@ansi
 npm install @ansible/ansible-ui-framework
 ```
 
-## Add the PageFramework to your application
+### Add the PageFramework to your application
 
 Near the top of your application add the [PageFramework](../components/PageFramework.md) component.
 
 This component adds the state management needed by the framework.
 
-## Use the framework in your application pages
+### Use the framework in your application pages
 
-### Use PageLayout to control the layout in your pages
+#### Use PageLayout to control the layout in your pages
 
 The [PageLayout](../components/PageLayout.md) is used as the container for the contents of the page. It enables page components to leverage full page layout and scrolling of sub content. An example is a full page table where the page header, toolbar, column headers, and pagination stay fixed, but the rows of the table can scroll.
 
@@ -45,7 +47,7 @@ The [PageLayout](../components/PageLayout.md) is used as the container for the c
 </Page>
 ```
 
-### Use PageHeader for the heading of your pages
+#### Use PageHeader for the heading of your pages
 
 The [PageHeader](../components/PageHeader.md) is used at the top of each page. It provides a consistent layout of header elements.
 
@@ -58,9 +60,9 @@ The [PageHeader](../components/PageHeader.md) is used at the top of each page. I
 </Page>
 ```
 
-### Add content to the page
+#### Add content to the page
 
-#### Table Pages
+##### Table Pages
 
 For pages containing a table, use the [PageTable](../components/PageTable.md) component. The PageTable support table, list, and card views of the data.
 
