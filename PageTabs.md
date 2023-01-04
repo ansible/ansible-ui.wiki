@@ -1,17 +1,21 @@
 The [PageTabs](./PageTabs) components is used for tabs when displaying multiple content components on a page.
 
-```tsc
+```tsx
 <Page>
   <PageLayout>
     <PageHeader ... />
     <PageTabs>
-      <PageTab title="Page 1">
+      <PageTab label="Page 1">
         ...
       </PageTab>
-      <PageTab title="Page 2">
+      <PageTab label="Page 2">
         ...
       </PageTab>
     </PageTabs>
   </PageLayout>
 </Page>
 ```
+
+| Prop  | Type     | Description
+| ----- | -------- | -----------
+| label | `string` | The label for the tab.
