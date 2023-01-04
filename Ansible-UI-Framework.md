@@ -18,7 +18,7 @@ There is an [Ansible UI Framework Demo](https://github.com/jamestalton/ansible-u
 npm install @ansible/ansible-ui-framework
 ```
 
-### Use the frameowork
+### Use the framework
 
 1. Use [PageFramework](./PageFramework) in your application.
 2. Use [PageLayout](./PageLayout) to control the layout in your pages.
