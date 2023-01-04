@@ -1,6 +1,8 @@
-## Inputs
+## Getting Started
 
-### Getting Started
+The Ansible UI Framework PageForm uses [react-hook-form](https://react-hook-form.com).
+
+The standard layout for creating a page with a form:
 
 ```tsx
 <Page>
@@ -12,6 +14,8 @@
   </PageLayout>
 </Page>
 ```
+
+## Inputs
 
 ### PageFormTextInput
 
