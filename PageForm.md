@@ -47,6 +47,24 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
 />
 ```
 
+### PageFormSelectOption
+
+```tsx
+<PageFormSelectOption
+  name="server"
+  label={t('Automation server')}
+  placeholderText={t('Select automation server')}
+  options={automationServers.map((host) => ({
+    label: host.name,
+    description: host.url,
+    value: host.url,
+    group:
+    host.type === 'controller' ? t('Automation controllers') : t('Automation hubs'),
+  }))}
+  isRequired
+/>
+```
+
 ## Validation
 
 | Prop | Type | Description
