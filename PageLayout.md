@@ -5,7 +5,7 @@ An example is a full page table where the page header, toolbar, column headers, 
 ```tsx
 <Page>
   <PageLayout>
-    <PageHeader />
+    <PageHeader ... />
     ...
   </PageLayout>
 <Page>
