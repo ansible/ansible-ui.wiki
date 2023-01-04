@@ -1,17 +1,15 @@
-## Getting Started
+The [PageForm](./PageForm) is used to create forms for input by the user.
 
-The Ansible UI Framework PageForm uses [react-hook-form](https://react-hook-form.com).
-
-The standard layout for creating a page with a form:
+PageForm and the input components wrap [PatternFly](https://www.patternfly.org) components using [react-hook-form](https://react-hook-form.com).
 
 ```tsx
 <Page>
   <PageLayout>
     <PageHeader />
     <PageForm>
-      <PageFormInput />
-      <PageFormInput />
-      <PageFormInput />
+      <PageFormInput... />
+      <PageFormInput... />
+      <PageFormInput... />
     </PageForm>
   </PageLayout>
 </Page>
@@ -38,12 +36,61 @@ The standard layout for creating a page with a form:
 
 | Prop | Type | Description
 | ---: | --- | ---
-| isRequired | boolean | Boolean which, if true, indicates that the input must have a value before the form can be submitted. You can assign a string to return an error message in the errors object.
-| maxLength | number | The maximum length of the value to accept for this input.
-| minLength | number | The minimum length of the value to accept for this input.
-| max | number | The minimum value to accept for this input.
-| min | number | The minimum value to accept for this input.
-| pattern | RegExp | The regex pattern for the input.
-| validate | Function \| Object | You can pass a callback function as the argument to validate, or you can pass an object of callback functions to validate all of them. This function will be executed on its own without depending on other validation rules included in the required attribute.
+| isRequired | `boolean` | Boolean which, if true, indicates that the input must have a value before the form can be submitted. You can assign a string to return an error message in the errors object.
+| maxLength | `number` | The maximum length of the value to accept for this input.
+| minLength | `number` | The minimum length of the value to accept for this input.
+| max | `number` | The minimum value to accept for this input.
+| min | `number` | The minimum value to accept for this input.
+| pattern | `RegExp` | The regex pattern for the input.
+| validate | `Function` \| `Object` | You can pass a callback function as the argument to validate, or you can pass an object of callback functions to validate all of them. This function will be executed on its own without depending on other validation rules included in the required attribute.
 
-Reference: https://react-hook-form.com/api/useform/register
+### Asynchronous validation
+
+The validate function can return a promise for asynchronous validation.
+
+```tsx
+<PageFormTextInput
+  ...
+  isRequired={{ value: true, message: "Some message" }}
+  minLength={{ value: 10, message: "Some message" }}
+  maxLength={{ value: 100, message: "Some message" }}
+  validate={async (value:string) => {
+    try{
+      const response = await fetch(...)
+      if(response.status === 404) return "Not found"
+    } catch(err) {
+       return error?.message ?? "Unknown error"
+    }
+  }}
+/>
+```
+
+### Validation error messages
+
+The framework has built in messages for standard validation.
+
+#### Default error messages
+
+PageFormTextInput with a label of "Organization name"
+    
+| Prop | Error message
+| --- | ---
+| isRequired | Organization name is required.
+| maxLength | Organization name cannot be greater than 100 characters.
+| minLength | Organization name must be at least 10 characters.
+
+#### Custom error messages
+
+Custom error messages can be provided by providing an object with a `value` and `message`.
+
+```tsx
+<PageFormTextInput
+  ...
+  isRequired={{ value: true, message: "Some message" }}
+  minLength={{ value: 10, message: "Some message" }}
+  maxLength={{ value: 100, message: "Some message" }}
+  pattern={/^startsWith/}
+/>
+```
+
+> Validation reference: https://react-hook-form.com/api/useform/register
