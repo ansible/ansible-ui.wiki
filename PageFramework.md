@@ -10,3 +10,6 @@ The PageFramework component needs to be placed near the top of your application 
 </PageFramework>
 ```
 
+TODO
+- Doc navigation hook
+- Doc translation hook
