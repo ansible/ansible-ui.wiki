@@ -1,18 +1,16 @@
 The [PageTable](./PageTable) component is for adding a table to a page.
 
 ```tsx
-<Page>
-  <PageLayout>
-    <PageHeader ... />
-    <PageTable
-      tableColumns={ ... }
-      toolbarFilters={ ... }
-      toolbarActions={ ... }
-      rowActions={ ... }
-      {...view}
-    />
-  </PageLayout>
-</Page>
+<PageLayout>
+  <PageHeader ... />
+  <PageTable
+    tableColumns={ ... }
+    toolbarFilters={ ... }
+    toolbarActions={ ... }
+    rowActions={ ... }
+    {...view}
+  />
+</PageLayout>
 ```
 
 | Prop | Type | Description
@@ -21,6 +19,8 @@ The [PageTable](./PageTable) component is for adding a table to a page.
 | [toolbarFilters](#toolbar-filters) | [IToolbarFilter](./IToolbarFilter)[] | The filters for the table, shown in the toolbar.
 | [toolbarActions](#toolbar-actions) | [IPageAction<T>](./IPageAction)[] | The actions for the table, shown in the toolbar.
 | [rowActions](#row-actions) | [IPageAction<T>](./IPageAction)[] | The actions for the items in the rows of the table.
+
+> There are many more props to the table, but most of them are handled by the [view](#view).
 
 ## View
 
