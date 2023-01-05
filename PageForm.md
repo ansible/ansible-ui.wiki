@@ -38,9 +38,9 @@ For async selection of options also allowing for text entry:
 <PageFormTextInput<Organization>
   name="organization"
   label="Organization"              
-  selectTitle: "Select organization"
-  selectValue: (organization) => organization.name;
-  selectOpen: openSelectOrganizationDialog;
+  selectTitle="Select organization"
+  selectValue={(organization) => organization.name}
+  selectOpen={openSelectOrganizationDialog}
 />
 ```
 
