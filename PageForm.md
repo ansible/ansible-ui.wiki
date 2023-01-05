@@ -26,8 +26,8 @@ SEE: [react-hook-form](https://react-hook-form.com)
 - `name` can neither start with a number nor use number as key name.
 - `name` supports both dot and bracket syntax, which allows you to easily create nested form fields.
 - `name` is using dot syntax only for typescript usage consistency, so bracket [] will not work for array form value.
-  - ✅ - 'test.0.firstName'
-  - ❌ - 'test[0]firstName'
+  - 'test.0.firstName' ✅
+  - 'test[0]firstName' ❌
 
 ### PageFormTextInput
 
