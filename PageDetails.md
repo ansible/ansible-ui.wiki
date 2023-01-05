@@ -11,7 +11,7 @@ The [PageDetails](./PageDetails) component is for displaying the details of an o
       Some value
     </PageDetail>
   <PageDetails>
-</Page>
+</PageLayout>
 ```
 
 For the PageDetail if the content is `null` or `undefined`, then the PageDetail will auto hide itself.
