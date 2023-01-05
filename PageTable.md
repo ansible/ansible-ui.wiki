@@ -17,9 +17,9 @@ The [PageTable](./PageTable) component is used for adding a table to a page.
 
 | Prop | Type | Description
 | ---  | --- | ---
-| toolbarFilters | [IToolbarFilter[]](./IToolbarFilter) | The filters for the table, shown in the toolbar.
-| toolbarActions | [IPageAction<T>](./IPageAction)[]` | The actions for the table, shown in the toolbar.
-| tableColumns | [ITableColumn<T>](./ITableColumn)[]` | The columns for the table.
+| toolbarFilters | [IToolbarFilter](./IToolbarFilter)[] | The filters for the table, shown in the toolbar.
+| toolbarActions | [IPageAction<T>](./IPageAction)[] | The actions for the table, shown in the toolbar.
+| tableColumns | [ITableColumn<T>](./ITableColumn)[] | The columns for the table.
 | rowActions | [IPageAction<T>](./IPageAction)[] | The actions for the items in the rows for the table.
 
 ## View
