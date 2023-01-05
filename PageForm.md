@@ -17,7 +17,7 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
 
 ## Inputs
 
-Inputs are bound the data context for the form by the `name` property of the input.
+Inputs are bound the data context of the form by the `name` property of the input.
 
 SEE: https://react-hook-form.com
 
