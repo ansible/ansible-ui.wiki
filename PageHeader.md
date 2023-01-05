@@ -14,7 +14,7 @@ The [PageHeader](https://github.com/ansible/ansible-ui/components/PageHeader.md)
 
 | Prop           | Type           | Description                       |
 | -------------- | -------------- | --------------------------------- |
-| navigation     | `ReactNode`.   | Page sub-navigation.              |
+| navigation     | `ReactNode`    | Page sub-navigation.              |
 | breadcrumbs    | `Breadcrumb[]` | The breadcrumbs for the page.     |
 | title          | `string`       | The title of the page.            |
 | titleHelpTitle | `string`       | The title of help popover.        |
