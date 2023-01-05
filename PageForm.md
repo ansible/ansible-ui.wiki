@@ -32,6 +32,18 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
 />
 ```
 
+For async selection of options also allowing for text entry:
+
+```tsx
+<PageFormTextInput<Organization>
+  name="organization"
+  label="Organization"              
+  selectTitle: "Select organization"
+  selectValue: (organization) => organization.name;
+  selectOpen: openSelectOrganizationDialog;
+/>
+```
+
 ### PageFormTextArea
 
 ```tsx
