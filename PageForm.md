@@ -20,7 +20,7 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
 
 Inputs are bound the data context of the form by the `name` property of the input.
 
-SEE: https://react-hook-form.com
+SEE: [react-hook-form](https://react-hook-form.com)
 
 - `name` is required and unique.
 - `name` can neither start with a number nor use number as key name.
