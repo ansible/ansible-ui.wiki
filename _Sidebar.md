@@ -3,9 +3,9 @@
 ### Core Components
 - [PageFramework](./PageFramework)
 - [PageLayout](./PageLayout)
+- [PageHeader](./PageHeader)
 
 ### Page Components
-- [PageHeader](./PageHeader)
 - [PageTable](./PageTable)
 - [PageForm](./PageForm)
 - [PageDetails](./PageDetails)
