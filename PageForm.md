@@ -3,16 +3,14 @@ The [PageForm](./PageForm) is used to create forms for input by the user.
 PageForm and the input components wrap [PatternFly](https://www.patternfly.org) components using [react-hook-form](https://react-hook-form.com).
 
 ```tsx
-<Page>
-  <PageLayout>
-    <PageHeader />
-    <PageForm>
-      <PageFormInput... />
-      <PageFormInput... />
-      <PageFormInput... />
-    </PageForm>
-  </PageLayout>
-</Page>
+<PageLayout>
+  <PageHeader />
+  <PageForm>
+    <PageFormInput... />
+    <PageFormInput... />
+    <PageFormInput... />
+  </PageForm>
+</PageLayout>
 ```
 
 ## Inputs
