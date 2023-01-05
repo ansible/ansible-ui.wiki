@@ -6,7 +6,7 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
 <PageLayout>
   <PageHeader />
   <PageForm<DataType>
-    onSubmit={(data, setError) => { /* Handle submit */ }}
+    onSubmit={(data: DataType, setError) => { /* Handle submit */ }}
     defaultValue={objectBeingEdited}
   >
     <PageFormInput... />
