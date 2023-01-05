@@ -1,13 +1,13 @@
-The [PageTable](./PageTable) component is used for adding a table to a page.
+The [PageTable](./PageTable) component is for adding a table to a page.
 
 ```tsx
 <Page>
   <PageLayout>
     <PageHeader ... />
     <PageTable
+      tableColumns={ ... }
       toolbarFilters={ ... }
       toolbarActions={ ... }
-      tableColumns={ ... }
       rowActions={ ... }
       {...view}
     />
@@ -17,10 +17,10 @@ The [PageTable](./PageTable) component is used for adding a table to a page.
 
 | Prop | Type | Description
 | ---  | --- | ---
+| [tableColumns](#table-columns) | [ITableColumn<T>](./ITableColumn)[] | The columns for the table.
 | [toolbarFilters](#toolbar-filters) | [IToolbarFilter](./IToolbarFilter)[] | The filters for the table, shown in the toolbar.
 | [toolbarActions](#toolbar-actions) | [IPageAction<T>](./IPageAction)[] | The actions for the table, shown in the toolbar.
-| [tableColumns](#table-columns) | [ITableColumn<T>](./ITableColumn)[] | The columns for the table.
-| [rowActions](#row-actions) | [IPageAction<T>](./IPageAction)[] | The actions for the items in the rows for the table.
+| [rowActions](#row-actions) | [IPageAction<T>](./IPageAction)[] | The actions for the items in the rows of the table.
 
 ## View
 
