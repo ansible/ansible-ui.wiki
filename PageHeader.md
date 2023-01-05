@@ -12,14 +12,13 @@ The [PageHeader](https://github.com/ansible/ansible-ui/components/PageHeader.md)
 </PageLayout>
 ```
 
-| Prop           | Type           | Description                       |
-| -------------- | -------------- | --------------------------------- |
-| navigation     | `ReactNode`    | Page sub-navigation.              |
-| breadcrumbs    | `Breadcrumb[]` | The breadcrumbs for the page.     |
-| title          | `string`       | The title of the page.            |
+| Prop           | Type           | Description                       | Location
+| -------------- | -------------- | --------------------------------- | ---
+| navigation     | `ReactNode`    | Page sub-navigation.              | top
+| breadcrumbs    | `Breadcrumb[]` | The breadcrumbs for the page.     | top left
+| title          | `string`       | The title of the page.            | left
 | titleHelpTitle | `string`       | The title of help popover.        |
 | titleHelp      | `ReactNode`    | The content for the help popover. |
-| description    | `string`       | The description of the page.      |
-| controls       | `ReactNode`    | Support for extra page controls. Placed at the top right of the header. |
-| headerActions  | `ReactNode`    | The actions for the page. Placed at the bottom right of the header. |
-
+| description    | `string`       | The description of the page.      | bottom left
+| controls       | `ReactNode`    | Support for extra page controls.  | top right
+| headerActions  | `ReactNode`    | The actions for the page.         | bottom right
