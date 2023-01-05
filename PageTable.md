@@ -1,30 +1,26 @@
 The [PageTable](./PageTable) component is used for adding a table to a page.
 
-| Prop | Type | Description
-| ---  | --- | ---
-| toolbarFilters | `IToolbarFilter[]` | The filters for the table, shown in the toolbar.
-| toolbarActions | `IPageAction<T>[]` | The actions for the table, shown in the toolbar.
-| tableColumns | `ITableColumn<T>[]` | The columns for the table.
-| rowActions | `IPageAction<T>[]` | The actions for the items in the rows for the table.
-
-
-
 ```tsx
 <Page>
   <PageLayout>
     <PageHeader ... />
-    <PageTable ... />
+    <PageTable
+      toolbarFilters={ ... }
+      toolbarActions={ ... }
+      tableColumns={ ... }
+      rowActions={ ... }
+      {...view}
+    />
   </PageLayout>
 </Page>
 ```
 
-The [PageTable](./PageTable) component uses
-- View - 
-- Toolbar actions](#toolbar-actions)
-- Toolbar filters](#toolbar-filters)
-- [Table columns](#table-columns)
-- [Row actions](#table-columns)
-
+| Prop | Type | Description
+| ---  | --- | ---
+| toolbarFilters | [IToolbarFilter[]](./IToolbarFilter) | The filters for the table, shown in the toolbar.
+| toolbarActions | [IPageAction<T>](./IPageAction)[]` | The actions for the table, shown in the toolbar.
+| tableColumns | [ITableColumn<T>](./ITableColumn)[]` | The columns for the table.
+| rowActions | [IPageAction<T>](./IPageAction)[] | The actions for the items in the rows for the table.
 
 ## View
 
