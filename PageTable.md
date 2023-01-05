@@ -1,7 +1,4 @@
-The PageTable component is used for adding a table to a page.
-See the <a href="docs/guides/PageTableGuide.md">Table Guide</a>.
-
-**Example**
+The [PageTable](./PageTable) component is used for adding a table to a page.
 
 ```tsx
 <Page>
@@ -11,6 +8,14 @@ See the <a href="docs/guides/PageTableGuide.md">Table Guide</a>.
   </PageLayout>
 </Page>
 ```
+
+The [PageTable](./PageTable) component uses
+- View - 
+- Toolbar actions](#toolbar-actions)
+- Toolbar filters](#toolbar-filters)
+- [Table columns](#table-columns)
+- [Row actions](#table-columns)
+
 
 ## View
 
