@@ -51,16 +51,21 @@ PageForm and the input components wrap [PatternFly](https://www.patternfly.org) 
 
 ```tsx
 <PageFormSelectOption
-  name="server"
-  label={t('Automation server')}
-  placeholderText={t('Select automation server')}
-  options={automationServers.map((host) => ({
-    label: host.name,
-    description: host.url,
-    value: host.url,
-    group:
-    host.type === 'controller' ? t('Automation controllers') : t('Automation hubs'),
-  }))}
+  name="userType"
+  label='User type'
+  placeholderText='Select user type'
+  options={[
+    {
+      label: 'Administrator',
+      description: 'Unrestricted access to all resources.',
+      value: 'administrator',
+    },
+    {
+      label: 'Normal user',
+      description: 'Only has access to resource based on permissions.',
+      value: 'user',
+    }
+  ]}
   isRequired
 />
 ```
