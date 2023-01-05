@@ -1,17 +1,15 @@
 The [PageHeader](https://github.com/ansible/ansible-ui/components/PageHeader.md) is used at the top of each page. It provides a consistent layout of header elements. PageHeader enables the responsive layout of the header.
 
 ```tsx
-<Page>
-  <PageLayout>
-    <PageHeader
-      breadcrumbs={[{ label: 'Home', to: '/home' }, { label: 'Page title' }]}
-      title='Page title'
-      description='Page description'
-      headerActions={<TypedActions actions={actions} />}
-    />
-    ...
-  </PageLayout>
-<Page>
+<PageLayout>
+  <PageHeader
+    breadcrumbs={[{ label: 'Home', to: '/home' }, { label: 'Page title' }]}
+    title='Page title'
+    description='Page description'
+    headerActions={<TypedActions actions={actions} />}
+  />
+  ...
+</PageLayout>
 ```
 
 | Prop           | Type           | Description                       |
