@@ -1,17 +1,17 @@
-#### [Home](./Home)
+### [Home](./Home)
 - [Ansible UI Framework](./Ansible-UI-Framework)
 
-#### Core Components
+### Core Components
 - [PageFramework](./PageFramework)
 - [PageLayout](./PageLayout)
 
-#### Page Components
+### Page Components
 - [PageHeader](./PageHeader)
 - [PageTable](./PageTable)
 - [PageForm](./PageForm)
 - [PageDetails](./PageDetails)
 - [PageTabs](./PageTabs)
 
-#### Bulk Action Components
+### Bulk Action Components
 - [BulkActionDialog](./BulkActionDialog)
 - [BulkConfirmationDialog](./BulkConfirmationDialog)
