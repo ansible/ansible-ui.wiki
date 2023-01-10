@@ -98,7 +98,7 @@ For async selection of options also allowing for text entry:
 
 ### PageFormSection
 
-A page section with a title that contains inputs.
+A form section with a title that contains inputs.
 
 ```tsx
 <PageSection title="My section">
