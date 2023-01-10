@@ -94,6 +94,44 @@ For async selection of options also allowing for text entry:
 />
 ```
 
+## Utils
+
+### PageFormSection
+
+A page section with a title that contains inputs.
+
+```tsx
+<PageSection title="My section">
+  <PageFormInput... />
+</PageSection>
+```
+
+### PageFormHidden
+
+A component that hides it's contents based on a [watch](https://react-hook-form.com/api/usewatch) and function to evaluate the watch.
+
+```tsx
+<PageFormHidden watch="somevalue" hidden={(somevalue)=>true} >
+  <PageFormInput... />
+  <PageFormInput... />
+</PageFormHidden>
+```
+
+### PageFormWatch
+
+A component that [watches](https://react-hook-form.com/api/usewatch) a value and makes it available.
+
+```tsx
+<PageFormWatch watch="somevalue" >
+  {(somevalue) => {
+    return <>
+      <PageFormInput... />
+      <PageFormInput... />
+    </>
+  }}
+</PageFormWatch>
+```
+
 ## Validation
 
 | Prop | Type | Description
