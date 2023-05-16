@@ -28,3 +28,4 @@ npm install @ansible/ansible-ui-framework
    - [PageForm](./PageForm) for forms
    - [PageDetails](./PageDetails) for details
    - [PageTabs](./PageTabs) for tabs
+   - [PageToolbar](./PageToolbar) for toolbar
