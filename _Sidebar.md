@@ -10,6 +10,7 @@
 [PageForm](./PageForm)  
 [PageDetails](./PageDetails)  
 [PageTabs](./PageTabs)  
+[PageToolbar](./PageToolbar)  
 
 ### Bulk Action Components
 [BulkActionDialog](./BulkActionDialog)  
