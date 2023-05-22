@@ -1,4 +1,4 @@
-This page covers three different kinds of empty state components. The descriptors below will indicate which one is appropriate for your use case.
+This page covers three different kinds of empty state components. The descriptors below will indicate which one is appropriate for your use case. NOTE: All error messages should be translated, if possible.
 
 The [EmptyStateError](https://github.com/ansible/ansible-ui/blob/main/framework/components/EmptyStateError.tsx) is used for server/network errors on a list view, notably, in PageTable.tsx. It has two optional props for a title and a message about the error.
 
