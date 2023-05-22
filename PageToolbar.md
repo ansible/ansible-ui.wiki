@@ -12,40 +12,40 @@ The PageToolbar contains pagination, sorting, filtering and view switch. It is u
         sortOptions={sortOptions}
       />
 ```
-| Prop          | optional | Type           | Description                       
-| --------------| -------- | -------------- | --------------------------------- 
-|  openColumnModal| yes| () => void|
-|  keyFn| no |(item: T) => string &verbar; number|
-|  itemCount| yes| number| number of items when zero means there's no data
-|  toolbarActions | yes| IPageAction<T>[]| array of all actions (see PageToolbarActions for more info) if empty actions will be hidden
-|  toolbarFilters | yes | IToolbarFilter[]| array of all filters (see PageToolbarFilters for more info) if empty filters will be hidden
-|  filters | yes | Record<string, string[]>| values of all set filters
-|  setFilters | yes | Dispatch<SetStateAction<Record<string, string[]>>>| function to add or remove a filter from set filters
-|  clearAllFilters | yes | () => void| function to remove all filters set by an user to default value (doesn't have to mean no filters)
-|  page| no | number| number of current page starting at 0
-|  perPage| no | number| number of items per page
-|  setPage| no | (page: number) => void| function to set current page
-|  setPerPage| no | (perPage: number) => void| function to set number of items per page
-|  isSelected| yes | (item: T) => boolean| function that
-|  selectedItems| yes | T[]| array of selected items on the page
-|  selectItem | yes | (item: T) => void| function to select an item
-|  unselectItem | yes | (item: T) => void| function to remove an item from selected
-|  selectItems| yes | (items: T[]) => void|
-|  unselectAll | yes| () => void| function to remove all selected items from selected
-|  onSelect | yes | (item: T) => void| function that is called when an item is selected
-|  showSelect | yes | boolean| disables/enables controls related to the selection 
-|  sort | yes | string| value of set sort
-|  setSort | yes | (sort: string) => void| function to set sort
-|  sortDirection | yes | 'asc' &verbar; 'desc'| value of sort direction 
-|  setSortDirection | yes | (sortDirection: 'asc' &verbar; 'desc') => void| function to set sort direction
-|  viewType | no | 'table' &verbar; 'list' &verbar; 'cards'| value of set view type
-|  setViewType | no | (viewType: 'table' &verbar; 'list' &verbar; 'cards') => void| function to set view type
-|  disableTableView | yes | boolean | disables table view control (if all three are disabled table view switch is hidden)
-|  disableListView | yes | boolean | disables list view control (if all three are disabled table view switch is hidden)
-|  disableCardView | yes | boolean | disable card view control (if all three are disabled table view switch is hidden)
-|  disableColumnManagement | yes | boolean| disable column management control
-|  bottomBorder | yes | boolean| shows bottom border
-|  sortOptions | yes | PageTableSortOption[]| (if there's no items sort will be hidden)
+| Prop           | Type           | Description                       
+| -------------- | -------------- | --------------------------------- 
+|  openColumnModal?| () => void|
+|  keyFn |(item: T) => string &verbar; number|
+|  itemCount?| number| number of items when zero means there's no data
+|  toolbarActions? | IPageAction<T>[]| array of all actions (see PageToolbarActions for more info) if empty actions will be hidden
+|  toolbarFilters? | IToolbarFilter[]| array of all filters (see PageToolbarFilters for more info) if empty filters will be hidden
+|  filters? | Record<string, string[]>| values of all set filters
+|  setFilters ? | Dispatch<SetStateAction<Record<string, string[]>>>| function to add or remove a filter from set filters
+|  clearAllFilters? | () => void| function to remove all filters set by an user to default value (doesn't have to mean no filters)
+|  page | number| number of current page starting at 0
+|  perPage | number| number of items per page
+|  setPage | (page: number) => void| function to set current page
+|  setPerPage | (perPage: number) => void| function to set number of items per page
+|  isSelected? | (item: T) => boolean| function that
+|  selectedItems? | T[]| array of selected items on the page
+|  selectItem? | (item: T) => void| function to select an item
+|  unselectItem? | (item: T) => void| function to remove an item from selected
+|  selectItems? | (items: T[]) => void|
+|  unselectAll?| () => void| function to remove all selected items from selected
+|  onSelect? | (item: T) => void| function that is called when an item is selected
+|  showSelect? | boolean| disables/enables controls related to the selection 
+|  sort? | string| value of set sort
+|  setSort? | (sort: string) => void| function to set sort
+|  sortDirection? | 'asc' &verbar; 'desc'| value of sort direction 
+|  setSortDirection?| (sortDirection: 'asc' &verbar; 'desc') => void| function to set sort direction
+|  viewType | 'table' &verbar; 'list' &verbar; 'cards'| value of set view type
+|  setViewType | (viewType: 'table' &verbar; 'list' &verbar; 'cards') => void| function to set view type
+|  disableTableView? | boolean | disables table view control (if all three are disabled table view switch is hidden)
+|  disableListView? | boolean | disables list view control (if all three are disabled table view switch is hidden)
+|  disableCardView? | boolean | disable card view control (if all three are disabled table view switch is hidden)
+|  disableColumnManagement ? | boolean| disable column management control
+|  bottomBorder? | boolean| shows bottom border
+|  sortOptions? | PageTableSortOption[]| (if there's no items sort will be hidden)
 
 ### PageToolbarFilters
 ```tsx
@@ -56,6 +56,7 @@ The PageToolbar contains pagination, sorting, filtering and view switch. It is u
         />
 ```
 TODO
+TODO - types of filters
 ### PageActions
 ```tsx
 <PageActions
