@@ -11,7 +11,7 @@
 [PageDetails](./PageDetails)  
 [PageTabs](./PageTabs)  
 [PageToolbar](./PageToolbar)  
-[PageDashboard(./PageDashboard)  
+[PageDashboard](./PageDashboard)  
 
 ### Components
 [BulkActionDialog](./BulkActionDialog)  
