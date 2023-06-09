@@ -15,5 +15,5 @@
 
 ### Components
 [BulkActionDialog](./BulkActionDialog)  
-[BulkConfirmationDialog](./BulkConfirmationDialog) 
+[BulkConfirmationDialog](./BulkConfirmationDialog)  
 [EmptyState](./EmptyState)
