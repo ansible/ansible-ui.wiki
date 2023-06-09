@@ -11,8 +11,9 @@
 [PageDetails](./PageDetails)  
 [PageTabs](./PageTabs)  
 [PageToolbar](./PageToolbar)  
-[EmptyState](./EmptyState)
+[PageDashboard(./PageDashboard)  
 
-### Bulk Action Components
+### Components
 [BulkActionDialog](./BulkActionDialog)  
-[BulkConfirmationDialog](./BulkConfirmationDialog)  
+[BulkConfirmationDialog](./BulkConfirmationDialog)
+[EmptyState](./EmptyState)
