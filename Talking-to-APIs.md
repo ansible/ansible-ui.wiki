@@ -52,7 +52,7 @@ import { pulpAPI } from '../api';
   // <PageTable {...view} />
 ```
 
-under the hood, these use [useSWR](https://swr.vercel.app/)
+under the hood, these use [useSWR](https://swr.vercel.app/) (via `framework/useView`)
 and the view returns:
 
 ```
