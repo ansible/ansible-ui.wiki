@@ -37,3 +37,9 @@ The primary testing method is now cypress component tests (https://docs.cypress.
 E2E tests also exist, in `cypress/e2e/hub`, but will no longer run against a clean DB, and won't be using galaxykit for data setup. The expectation is that a test creates a unique thing, tests any relevant actions, and deletes it. There are helpers to find the thing by filtering for it, there is also a cronjob that regularly removes old test data.
 
 There is no dependabot, updates are done through a periodic `npm run upgrade` github action, using https://www.npmjs.com/package/npm-check-updates.
+
+---
+
+rebase: `git fetch ; git rebase origin/main`
+
+prettier: `npm run prettier:fix` (not just prettier)
