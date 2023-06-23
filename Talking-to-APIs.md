@@ -17,19 +17,20 @@ use in detail screen
 use in list screens
 
 ```typescript
-import { idKeyFn, useHubView } from '../useHubView';
-import { hubAPI } from '../api';
+import { useHubView } from '../useHubView';
+import { hubAPI, pulpIdKeyFn } from '../api';
 
 
   // const toolbarFilters = useApprovalFilters();
   // const tableColumns = useApprovalsColumns();
 
-  const view = useHubView<Approval>(
-    hubAPI`/_ui/v1/collection-versions/`,
-    idKeyFn,
+  const view = useHubView<Approval>({
+    url: hubAPI`/_ui/v1/collection-versions/`,
+    keyFn: pulpIdKeyFn, // how to tell items apart: id (idKeyFn), pulp_id (pulpIdKeyFn) , pulp_href (pulpHrefKeyFn), name (nameKeyFn)
     toolbarFilters,
-    tableColumns
-  );
+    tableColumns,
+    queryParams: { 'foo': 'bar' }, // extra params
+  });
 
   // <PageTable {...view} />
 ```
@@ -42,12 +43,12 @@ import { pulpAPI } from '../api';
   // const toolbarFilters = useTaskFilters();
   // const tableColumns = useTaskColumns();
 
-  const view = usePulpView<Task>(
-    pulpAPI`/tasks/`,
-    pulpHRefKeyFn,
+  const view = usePulpView<Task>({
+    url: pulpAPI`/tasks/`,
+    keyFn: pulpHrefKeyFn,
     toolbarFilters,
     tableColumns
-  );
+  });
 
   // <PageTable {...view} />
 ```
