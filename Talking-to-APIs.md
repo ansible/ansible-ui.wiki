@@ -36,8 +36,8 @@ import { hubAPI, pulpIdKeyFn } from '../api';
 ```
 
 ```typescript
-import { getIdFromPulpHref, usePulpView } from '../usePulpView';
-import { pulpAPI } from '../api';
+import { usePulpView } from '../usePulpView';
+import { pulpAPI, pulpHrefKeyFn } from '../api';
 
 
   // const toolbarFilters = useTaskFilters();
