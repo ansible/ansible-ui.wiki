@@ -1,10 +1,21 @@
-##### requestGet, postRequest, requestDelete, patchRequest, use\*Request
+#### Overview
 
-these just do a http request (using `ky`) with the right csrf token
-use in actions and other hooks
+|method|description|priority|
+|-|-|-|
+|use*View|hook for reloadable GET list requests|:top: use for list screens|
+|useGet|hook for a reloadable GET request|:top: use for detail screens|
+|use*Request|hooks providing bare request functions with error handling|use for one-time requests without reloads|
+|requestGet, postRequest, requestDelete, patchRequest|bare request functions|:arrow_down: use in utility function without any react context|
 
-`use*Request` seem to be similar to the above, with more error handling?
-eg. `useGetRequest` returns a function `(url, query?)` for use by `useSWR`
+
+##### use\*Request, requestGet, postRequest, requestDelete, patchRequest
+
+All of these just do a http request (using `ky`) with the right csrf token - for use in actions and other hooks.
+
+They come in the bare function variant, and a `use*Request` variant which provides more error handling & hook logic.
+For example, `useGetRequest` returns a function `(url, query?)`, callable either directly or by `useSWR`.
+
+Prefer `use\*Request` over `requestGet`/`*Request` when possible, the exception being util functions with no access to any hook context.
 
 ##### useGet
 
