@@ -96,9 +96,9 @@ while Hub needs configurable prefixes, thus:
 
 #### `hubAPI`, `pulpAPI`
 
-example: ``url: pulpAPI`tasks/`,``
+example: ``url: pulpAPI`/tasks/`,``
 
-by default, pulpAPI`/tasks/` === hubAPI`/pulp/api/v3/tasks/` === `/api/automation-hub/pulp/api/v3/tasks/`,
+by default, `` pulpAPI`/tasks/` === hubAPI`/pulp/api/v3/tasks/` === `/api/automation-hub/pulp/api/v3/tasks/` ``,
 but can be overridden by running `npm run hub -- --env hub_api_base_path='/api/galaxy'` (or any other base path starting with `/api/`)
 
 Both `hubAPI` and `pulpAPI` also handle escaping, `` hubAPI`/_ui/v1/namespaces/${namespace.name}/` `` will `encodeURIComponent` all interpolations.
