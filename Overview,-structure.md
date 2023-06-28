@@ -14,3 +14,10 @@ files use named exports, with the filename the same as the export name (`Approva
 `npm run start` runs the whole UI, including API selector, while `npm run awx|eda|hub` allows running a single component.
 
 TODO: add corresponding example for a detail screen with/without tabs, link code examples
+
+#### See also
+
+   * https://github.com/ansible/ansible-ui/wiki/Differences-from-ansible-hub-ui
+   * https://github.com/ansible/ansible-ui/wiki/Overview,-structure
+   * https://github.com/ansible/ansible-ui/wiki/Talking-to-APIs
+   * https://github.com/ansible/ansible-ui/wiki/Handling-user-actions
