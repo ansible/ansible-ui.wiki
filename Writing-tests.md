@@ -25,5 +25,7 @@ Run with `npm run cypress:run:e2e`? TODO: auth?
 Tests are expected to run in a shared environment - need to create a unique item, search for it, test any actions, and clean up.
 (Automatic cleanup should happen automatically that cleans old items ..overnight?)
 
-TODO: there's a naming convention for the new items, what is it?
-TODO: not available for hub yet
+TODO: there's a naming convention for the new items, what is it?  
+TODO: not available for hub yet  
+prefix names with e2e  
+aap-dev
