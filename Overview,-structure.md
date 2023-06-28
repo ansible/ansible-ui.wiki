@@ -12,3 +12,5 @@ Under `frontend/$component`, things are ordered by topic (eg. `approvals`, `name
 files use named exports, with the filename the same as the export name (`Approvals.tsx` & `export function Approvals(){...}`), with no index files.
 
 `npm run start` runs the whole UI, including API selector, while `npm run awx|eda|hub` allows running a single component.
+
+TODO: add corresponding example for a detail screen with/without tabs, link code examples
