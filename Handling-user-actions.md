@@ -65,6 +65,7 @@ import { useDeleteHubNamespaces } from './useDeleteHubNamespaces';
 
 TODO: how to disabled/invisible action, possible, but find examples
 
+
 #### bulk actions
 
 Most actions can be run for 1 to N items, this is called bulk actions, and usually implemented by the tooling calling action `onClick` for each item in batches, and reporting results in the same tasks modal. (And available from list screen toolbar, when items are selected in the list.)
@@ -75,3 +76,16 @@ Not sure but probably [BulkActionDialog](https://github.com/ansible/ansible-ui/w
 TODO: tasks modal (is that ^?).
 
 All actions (except for navigation) now report their results in a tasks modal, this replaces any success/failure alerts.
+
+
+#### icon conventions
+
+icons seem to be used for most/all action buttons, TODO document the right icons
+
+|action|icon|description|
+|-|-|-|
+|Create|`PlusIcon`||
+|Edit|`EditIcon`||
+|Delete|`TrashIcon`||
+
+(all `import { PlusIcon } from '@patternfly/react-icons'`)
