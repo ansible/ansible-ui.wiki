@@ -63,11 +63,15 @@ import { useDeleteHubNamespaces } from './useDeleteHubNamespaces';
 `type` allows for `PageActionType.Separator` and `PageActionType.Button` (any more?)
 `isPinned` pulls it out of the kebab,
 
+TODO: how to disabled/invisible action, possible, but find examples
+
+#### bulk actions
+
+Most actions can be run for 1 to N items, this is called bulk actions, and usually implemented by the tooling calling action `onClick` for each item in batches, and reporting results in the same tasks modal. (And available from list screen toolbar, when items are selected in the list.)
+
 The hook calls `const bulkAction = useBulkConfirmation<Collection>();` for the delete confirmation modal.
 Not sure but probably [BulkActionDialog](https://github.com/ansible/ansible-ui/wiki/BulkActionDialog) for other actions?
 
 TODO: tasks modal (is that ^?).
 
 All actions (except for navigation) now report their results in a tasks modal, this replaces any success/failure alerts.
-
-TODO: how to disabled/invisible action, possible, but find examples
