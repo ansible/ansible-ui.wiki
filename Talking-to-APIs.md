@@ -1,4 +1,4 @@
-#### Overview
+### Overview
 
 |method|description|priority|
 |-|-|-|
@@ -7,8 +7,9 @@
 |use*Request|hooks providing bare request functions with error handling|use for one-time requests without reloads|
 |requestGet, postRequest, requestDelete, patchRequest|bare request functions|:arrow_down: use in utility function without any react context|
 
+### Methods
 
-##### use\*Request, requestGet, postRequest, requestDelete, patchRequest
+#### use\*Request, requestGet, postRequest, requestDelete, patchRequest
 
 All of these just do a http request (using `ky`) with the right csrf token - for use in actions and other hooks.
 
@@ -17,13 +18,13 @@ For example, `useGetRequest` returns a function `(url, query?)`, callable either
 
 Prefer `use\*Request` over `requestGet`/`*Request` when possible, the exception being util functions with no access to any hook context.
 
-##### useGet
+#### useGet
 
 `useGet` takes `(url, query?, refreshInterval?)` and returns `{ data, error, refresh, isLoading }` - using `useSWR`
 
 use in detail screen
 
-##### use\*View
+#### use\*View
 
 use in list screens
 
@@ -84,3 +85,20 @@ itemCount
 pageItems
 refresh
 ```
+
+### Helpers
+
+For API urls,
+Controller uses bare strings, starting with `/api/v2/`,
+EDA uses bare strings, starting with `/api/eda/`,
+monorepo login uses `/api/login` and `/api/logout`,
+while Hub needs configurable prefixes, thus:
+
+#### `hubAPI`, `pulpAPI`
+
+example: ``url: pulpAPI`tasks/`,``
+
+by default, pulpAPI`/tasks/` === hubAPI`/pulp/api/v3/tasks/` === `/api/automation-hub/pulp/api/v3/tasks/`,
+but can be overridden by running `npm run hub -- --env hub_api_base_path='/api/galaxy'` (or any other base path starting with `/api/`)
+
+Both `hubAPI` and `pulpAPI` also handle escaping, `` hubAPI`/_ui/v1/namespaces/${namespace.name}/` `` will `encodeURIComponent` all interpolations.
