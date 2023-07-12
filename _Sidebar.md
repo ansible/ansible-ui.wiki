@@ -18,4 +18,5 @@
 [BulkActionDialog](./BulkActionDialog)  
 [BulkConfirmationDialog](./BulkConfirmationDialog)  
 [EmptyState](./EmptyState)   
-[PageCarousel](./PageCarousel)
+[PageCarousel](./PageCarousel)  
+[ReorderItems](./ReorderItems)
