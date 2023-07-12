@@ -121,14 +121,14 @@ export function Users() {
 
 ## Toolbar Actions
 
-Toolbar actions are specified using ITypedAction.
+Toolbar actions are specified using IPageAction.
 
 ```tsx
 export function Users() {
   const view = useMyApiView<IUser>({ url: '/api/users' })
   const tableColumns = ...
   const toolbarFilters = ...
-  const toolbarActions = useMemo<ITypedAction<IUser>[]>(
+  const toolbarActions = useMemo<IPageAction<IUser>[]>(
     () => [
       {
         type: TypedActionType.button,
@@ -163,7 +163,7 @@ export function Users() {
 
 ## Row Actions
 
-Row actions are specified using ITypedAction.
+Row actions are specified using IPageAction.
 
 ```tsx
 export function Users() {
@@ -171,7 +171,7 @@ export function Users() {
   const tableColumns = ...
   const toolbarFilters = ...
   const toolbarActions = ...
-  const rowActions = useMemo<IItemAction<Team>[]>(
+  const rowActions = useMemo<IPageAction<Team>[]>(
     () => [
       {
         icon: EditIcon,
