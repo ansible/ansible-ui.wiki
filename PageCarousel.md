@@ -26,7 +26,7 @@ The PageCarousel component is responsive and the number of cards displayed withi
 
 ## PageDashboardCarousel
 
-If the carousel component is being utilized in the context of a page dashboard, the wrapper component `PageDashboardCarousel` can be utilized. The `PageDashboardCarousel` accepts a title, link and width and displays the underlying child components in a carousel within a PageDashboardCard.
+If the carousel component is being utilized in the context of a page dashboard, the wrapper component `PageDashboardCarousel` can be utilized. The `PageDashboardCarousel` accepts a title, link and width and displays the underlying child components in a carousel within a `PageDashboardCard`.
 
 ```tsx
 <PageDashboardCarousel
@@ -58,7 +58,7 @@ If the carousel component is being utilized in the context of a page dashboard, 
 | title | `string` | A title for the PageDashBoardCard within which the carousel appears
 | linkText? | `string` | Text for link that shows up in the top right corner of the card
 | to? | `string` | Route to link the `linkText` to
-| width | `PageDashboardCardWidth` | Width of PageDashBoardCard (options are 'xxs', 'xs', 'sm', 'md', 'lg', 'xl', 'xxl')
+| width | `PageDashboardCardWidth` | Width of `PageDashBoardCard` (options are 'xxs', 'xs', 'sm', 'md', 'lg', 'xl', 'xxl')
 
 ### Example
 
