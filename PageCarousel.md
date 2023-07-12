@@ -21,7 +21,7 @@ The PageCarousel component is responsive and the number of cards displayed withi
 
 | Prop  | Type     | Description
 | ----- | -------- | -----------
-| carouselId | `string` | A unique ID to enable distinguishing multiple carousels on a page
+| carouselId | `string` | A unique ID to distinguish between multiple carousels on a page
 
 
 ## PageDashboardCarousel
