@@ -12,8 +12,10 @@
 [PageTabs](./PageTabs)  
 [PageToolbar](./PageToolbar)  
 [PageDashboard](./PageDashboard)  
+[PageDashboardCarousel](./PageCarousel)
 
 ### Components
 [BulkActionDialog](./BulkActionDialog)  
 [BulkConfirmationDialog](./BulkConfirmationDialog)  
 [EmptyState](./EmptyState)
+[PageCarousel](./PageCarousel)
