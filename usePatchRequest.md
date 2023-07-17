@@ -1,0 +1,1 @@
+[usePatchRequest](https://github.com/ansible/ansible-ui/blob/main/frontend/common/crud/usePatchRequest.tsx)
