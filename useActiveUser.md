@@ -1,0 +1,1 @@
+[useActiveUser](https://github.com/ansible/ansible-ui/blob/main/frontend/common/useActiveUser.tsx)
