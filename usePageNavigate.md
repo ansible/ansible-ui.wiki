@@ -1,0 +1,1 @@
+[usePageNavigate](https://github.com/ansible/ansible-ui/blob/main/framework/components/usePageNavigate.tsx)
