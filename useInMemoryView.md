@@ -1,0 +1,1 @@
+[useInMemoryView](https://github.com/ansible/ansible-ui/blob/main/framework/useInMemoryView.tsx)
