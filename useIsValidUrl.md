@@ -1,0 +1,1 @@
+[useIsValidUrl](https://github.com/ansible/ansible-ui/blob/main/frontend/common/validation/useIsValidUrl.tsx)
