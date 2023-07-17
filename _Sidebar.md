@@ -12,7 +12,7 @@
 [PageTabs](./PageTabs)  
 [PageToolbar](./PageToolbar)  
 [PageDashboard](./PageDashboard)  
-[PageDashboardCarousel](https://github.com/ansible/ansible-ui/wiki/PageCarousel#pagedashboardcarousel)
+[PageDashboardCarousel](./PageCarousel#pagedashboardcarousel)
 
 ### Components
 [BulkActionDialog](./BulkActionDialog)  
