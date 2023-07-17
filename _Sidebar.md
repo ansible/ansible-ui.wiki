@@ -1,18 +1,18 @@
 **[Ansible UI Framework](./Ansible-UI-Framework)**
 
 ### Core Components
-[PageFramework](./PageFramework)  
-[PageLayout](./PageLayout)  
+[PageFramework](./PageFramework)
 [PageHeader](./PageHeader)  
+[PageLayout](./PageLayout)  
 
-### Page Components
-[PageTable](./PageTable)  
-[PageForm](./PageForm)  
+### Page Components 
+[PageDashboard](./PageDashboard)  
+[PageDashboardCarousel](./PageCarousel#pagedashboardcarousel)  
 [PageDetails](./PageDetails)  
+[PageForm](./PageForm)  
+[PageTable](./PageTable)  
 [PageTabs](./PageTabs)  
 [PageToolbar](./PageToolbar)  
-[PageDashboard](./PageDashboard)  
-[PageDashboardCarousel](./PageCarousel#pagedashboardcarousel)
 
 ### Components
 [BulkActionDialog](./BulkActionDialog)  
