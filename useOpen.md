@@ -1,0 +1,1 @@
+[useOpen](https://github.com/ansible/ansible-ui/blob/main/framework/components/useOpen.tsx)
