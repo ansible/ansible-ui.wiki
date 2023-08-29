@@ -1,1 +1,27 @@
 This is the overview of hub project.
+
+# Basics [Hub](./Hub-Basics) 
+# API
+# Pages
+
+This is description of the pages with additional in depth info of how it is working in the background and what needs to be aware of when
+developing.
+
+## Dashboard
+
+## Automation Content
+### Namespaces
+### Collections
+### Execution Environments
+### Signature Keys
+
+## Administration
+### Repositories
+### Remote Registries
+### Tasks
+### Approvals
+### Remotes
+
+## Access
+# API Token
+
