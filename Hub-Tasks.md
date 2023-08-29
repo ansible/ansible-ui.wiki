@@ -15,7 +15,7 @@ Then we can ask for this task:
 
 Result can be:
 <pre>
-```{
+{
     "pulp_id": "018a41d4-161c-7edf-bcaa-6246188c9a7f",
     "name": "pulp_ansible.app.tasks.deletion.delete_collection",
     "created_at": "2023-08-29T15:05:32.957732Z",
@@ -32,7 +32,7 @@ Result can be:
     "parent_task": null,
     "child_tasks": [],
     "progress_reports": []
-}```
+}
 </pre>
 
 UI is waiting for task but after some another repeated calls with delay for several seconds, API returns state: "completed" with some addional information and we know that now, the operation is finished.
