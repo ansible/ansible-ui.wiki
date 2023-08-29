@@ -16,9 +16,9 @@ developing.
 ### Signature Keys
 
 ## Administration
-### [Repositories](./Hub/Repositories) 
+### [Repositories](./Hub-Repositories) 
 ### Remote Registries
-### [Tasks](./Hub/Tasks) 
+### [Tasks](./Hub-Tasks) 
 ### [Approvals](./Hub-Approvals) 
 ### Remotes
 
