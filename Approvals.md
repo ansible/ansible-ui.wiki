@@ -6,16 +6,16 @@ uses the same API as Collections page. So additional information can be found he
 
 If the collection is in multiple repositories (lets say 3), API result will contains 3 records:
 
-Collection1 Repository1 <br>
-Collection1 Repository2 <br>
-Collection1 Repository3 <br>
+ - Collection1 Repository1 <br>
+ - Collection1 Repository2 <br>
+ - Collection1 Repository3 <br>
 
 Note that API returns also pulphref of the collection (see in pulp documentation) and this pulphref is the same for every result. So if you
 want to create unique key for the row, it must be combination of collection and repository.
 
 There are three types (also called pipeline) of repositories:
 
-Rejected, Approved and Staging (also called Needs Review in UI)
+ - Rejected, Approved and Staging (also called Needs Review in UI)
 
 We have only Rejected repo called directly Rejected, but we can have multiple repositories with pipeline Approved and Staging.
 
