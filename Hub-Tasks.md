@@ -38,3 +38,6 @@ Result can be:
 UI is waiting for task but after some another repeated calls with delay for several seconds, API returns state: "completed" with some addional information and we know that now, the operation is finished.
 
 # Tasks in UI
+
+Tasks in UI can show user what tasks are currently queued in backend. It shows more info in task detail.
+Task detail info can be sometimes used in alerts - for example when some long task starts, user can notified with link to the running task.
