@@ -3,7 +3,7 @@ Approvals are mechanism of handling collections in system.
 Every collection can be in multiple repositories. API in this page returns both Collection info and Repository info.
 If the collection is in multiple repositories (lets say 3), result will contains 3 records:
 
-Collection1 Repository1
+Collection1 Repository1 <br>
 Collection1 Repository2
 Collection1 Repository3
 
