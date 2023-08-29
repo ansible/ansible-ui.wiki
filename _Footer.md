@@ -3,7 +3,7 @@ When using useGet evaluate the need to add error, refresh or isLoading state. Fo
 
 
 
-```
+```js
   const
 
 {     data: task,     error,     refresh,   }
