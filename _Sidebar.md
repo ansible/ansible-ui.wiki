@@ -49,8 +49,3 @@
 [useInvalidateCache](./useInvalidateCache)  
 ### Validation 
 [useIsValidUrl](./useIsValidUrl)  
-
-# Frontend
-## Hub
-[HubOverview](./Hub/Overview)
-[HubAPI](./Hub/API)
