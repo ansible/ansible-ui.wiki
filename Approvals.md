@@ -4,8 +4,8 @@ Every collection can be in multiple repositories. API in this page returns both 
 If the collection is in multiple repositories (lets say 3), result will contains 3 records:
 
 Collection1 Repository1 <br>
-Collection1 Repository2
-Collection1 Repository3
+Collection1 Repository2 <br>
+Collection1 Repository3 <br>
 
 There are three types of repositories:
 
