@@ -18,7 +18,7 @@ developing.
 ## Administration
 ### [Repositories](./Hub/Repositories) 
 ### Remote Registries
-### [Tasks](./Hub/Taks) 
+### [Tasks](./Hub/Tasks) 
 ### [Approvals](./Hub/Approvals) 
 ### Remotes
 
