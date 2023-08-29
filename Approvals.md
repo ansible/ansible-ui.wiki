@@ -15,7 +15,9 @@ want to create unique key for the row, it must be combination of collection and 
 
 There are three types (also called pipeline) of repositories:
 
- - Rejected, Approved and Staging (also called Needs Review in UI)
+ - Rejected
+ - Approved
+ - Staging (also called Needs Review in UI)
 
 We have only Rejected repo called directly Rejected, but we can have multiple repositories with pipeline Approved and Staging.
 
