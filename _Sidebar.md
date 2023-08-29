@@ -51,6 +51,6 @@
 [useIsValidUrl](./useIsValidUrl)  
 
 # Frontend
-### Hub
+## Hub
 [HubOverview](./Hub/Overview)
 [HubAPI](./Hub/API)
