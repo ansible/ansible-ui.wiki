@@ -1,9 +1,3 @@
-# Frontend
-- [Hub](./Hub)
-  - [Overview](./Hub/Overview)
-  - [API](./Hub/API)
-
-# Framework
 **[Ansible UI Framework](./Ansible-UI-Framework)**
 
 # Core Components
@@ -55,3 +49,8 @@
 [useInvalidateCache](./useInvalidateCache)  
 ### Validation 
 [useIsValidUrl](./useIsValidUrl)  
+
+# Frontend
+### Hub
+[HubOverview](./Hub/Overview)
+[HubAPI](./Hub/API)
