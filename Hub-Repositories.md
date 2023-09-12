@@ -15,7 +15,7 @@ Distributions exist to expose a repository to outside - sync or upload work thro
 Hub doesn't allow manipulating distributions directly, but allows creating a distribution when a repo doesn't have one, and uses a heuristic to figure out the right distribution to use when multiple are present (`repositoryBasePath`: prefer same name, or oldest).
 
 Remotes contain the configuration needed to sync from an external source - server, tokens/passwords, `requirements.yaml`.
-A repository needs to be associated with a remove in order to sync from that source. (Multiple repositories could use the same remote, but why, you need a different remote for a different `requirements.yaml` value.)
+A repository needs to be associated with a remote in order to sync from that source. (Multiple repositories could use the same remote, but why, you need a different remote for a different `requirements.yaml` value.)
 
 The traditional flow only used 3+2 repos: `staging` -> `approved` | `rejected`. Uploads would go to `staging`, approval or rejection would move to `approved` or `rejected`. There would also be a `rh-certified` and a `community` repository, both preconfigured with remotes that sync from `galaxy.ansible.com` and `console.redhat.com`.
 
