@@ -1,0 +1,24 @@
+[Overview](./Hub-Overview) > Repositories
+
+### Repositories
+
+Repositories exist to group ansible collections; unlike namespaces, the repository name is not part of the collection data, the same collection version may be present in multiple repositories.
+
+Most interactions with a repository are really interactions with the latest repository version of that repository. A repository may have multiple versions, these are immutable, so any change to the repo creates a new version. Depending on the repository config, 0 to all previous versions can be retained. The UI allows limited inspection of previous versions in the repository detail Versions tab.
+
+A collection may also be in 0 repositories: when a collection version gets removed, it may still be referenced in a previous repo version. (Most list APIs filter these out.) The artifact itself will exist even after the last repo version stops referencing it, until regular orphan cleanup happens after at least 24 hrs. (`oci-env exec pulp orphan cleanup --protection-time 0`)
+
+In pulp, a repository may have zero to many distributions, and an optional remote.
+
+Distributions exist to expose a repository to outside - sync or upload work through a distribution, it also provides a `base_path` (url fragment). Any repository actions that use a `base_path` need at least one distribution to exist.
+
+Hub doesn't allow manipulating distributions directly, but allows creating a distribution when a repo doesn't have one, and uses a heuristic to figure out the right distribution to use when multiple are present (`repositoryBasePath`: prefer same name, or oldest).
+
+Remotes contain the configuration needed to sync from an external source - server, tokens/passwords, `requirements.yaml`.
+A repository needs to be associated with a remove in order to sync from that source. (Multiple repositories could use the same remote, but why, you need a different remote for a different `requirements.yaml` value.)
+
+The traditional flow only used 3+2 repos: `staging` -> `approved` | `rejected`. Uploads would go to `staging`, approval or rejection would move to `approved` or `rejected`. There would also be a `rh-certified` and a `community` repository, both preconfigured with remotes that sync from `galaxy.ansible.com` and `console.redhat.com`.
+
+Since 2.4+, users can also create custom repositories; assign them a pipeline setting (`staging`, `approved`, none) to allow for custom upload/approval targets; copy collections between repositories, remove from repositories, etc.
+
+The underlying pulp repository concept is also used in Execution Environments, but each EE gets its own repository and they are not visible in the UI.
