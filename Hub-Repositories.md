@@ -17,8 +17,8 @@ Hub doesn't allow manipulating distributions directly, but allows creating a dis
 Remotes contain the configuration needed to sync from an external source - server, tokens/passwords, `requirements.yaml`.
 A repository needs to be associated with a remote in order to sync from that source. (Multiple repositories could use the same remote, but why, you need a different remote for a different `requirements.yaml` value.)
 
-The traditional flow only used 3+2 repos: `staging` -> `approved` | `rejected`. Uploads would go to `staging`, approval or rejection would move to `approved` or `rejected`. There would also be a `rh-certified` and a `community` repository, both preconfigured with remotes that sync from `galaxy.ansible.com` and `console.redhat.com`.
+The traditional flow only used 3+2 repos: `staging` -> `published` | `rejected`. Uploads would go to `staging`, approval or rejection would move to `published` or `rejected`. There would also be a `rh-certified` and a `community` repository, both preconfigured with remotes that sync from `galaxy.ansible.com` and `console.redhat.com`.
 
-Since 2.4+, users can also create custom repositories; assign them a pipeline setting (`staging`, `approved`, none) to allow for custom upload/approval targets; copy collections between repositories, remove from repositories, etc.
+Since 2.4+, users can also create custom repositories; assign them a pipeline setting (`staging`, `approved`, none) to allow for custom upload/approval targets (+ a modal to chose, when there are options); copy collections between repositories, remove from repositories, etc.
 
 The underlying pulp repository concept is also used in Execution Environments, but each EE gets its own repository and they are not visible in the UI.
