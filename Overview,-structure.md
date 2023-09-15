@@ -22,3 +22,4 @@ TODO: add corresponding example for a detail screen with/without tabs, link code
    * https://github.com/ansible/ansible-ui/wiki/Talking-to-APIs
    * https://github.com/ansible/ansible-ui/wiki/Handling-user-actions
    * https://github.com/ansible/ansible-ui/wiki/Writing-tests
+   * https://github.com/ansible/ansible-ui/wiki/Hub-Overview
