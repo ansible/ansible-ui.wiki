@@ -12,12 +12,12 @@ developing.
 ## Automation Content
 ### Namespaces
 ### Collections
-### Execution Environments
+### [Execution Environments](./Hub-Execution-Environments)
 ### Signature Keys
 
 ## Administration
-### [Repositories](./Hub-Repositories) 
-### Remote Registries
+### [Repositories](./Hub-Repositories)
+### [Remote Registries](./Hub-Remote-Registries)
 ### [Tasks](./Hub-Tasks) 
 ### [Approvals](./Hub-Approvals) 
 ### Remotes
