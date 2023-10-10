@@ -45,13 +45,23 @@ All this really does is use the container info and the selected server URL to co
 #### Signing
 
 https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/container_signing/
+TODO wait for or follow AAH-1989
 
 #### Manage Tags
 
-```
-TODO 
-detail screens..
+TODO
+
+#### Detail screens
+
+TODO list
 Activity, Images, Image layers (by tag & digest)
-multi-arch images
-namespace optional - magic route suffix
-```
+
+#### Multi-arch images
+
+Example: library/alpine from dockerhub
+
+TODO mention it should work if apis there but currently limited, one screen disabled while some functionality moved to the other.. details
+
+#### Misc
+
+TODO namespace optional - magic route suffix
