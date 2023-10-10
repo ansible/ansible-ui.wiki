@@ -39,6 +39,8 @@ Images shows individual images/digests/versions, and allows managing tags and re
 
 (+ a shared Access tab)
 
+:exclamation: Constructing the proper `docker pull` string is non-trivial - use [`getContainersURL`](https://github.com/ansible/ansible-hub-ui/blob/master/src/utilities/get-repo-url.ts#L15-L31). (The formats are `url/image`, `url/image:tag`, `url/image@digest` (including a `sha256:` prefix).)
+
 
 #### Use in Controller
 
