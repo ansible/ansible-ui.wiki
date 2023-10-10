@@ -28,6 +28,18 @@ UI for adding remote EEs needs a [Remote Registry](./Hub-Remote-Registries) to e
 Local and Remote containers are mostly identical in the UI, except remotes can be synced and the edit form is different.
 
 
+#### Detail screens
+
+Details tab shows how to pull from hub, and allows editing README.
+(And a header with Edit, [Sync], Use in Controller, Delete, Sign; signature status, and for remotes last update status.)
+
+Activity shows recent changes to tags & images, with a click-through to an Image layers view (for tags and digests).
+
+Images shows individual images/digests/versions, and allows managing tags and removing layers.
+
+(+ a shared Access tab)
+
+
 #### Use in Controller
 
 A "Use in Controller" action is available for containers - you can select a container by tag or digest (sha), and use the use in controller modal to open this in a linked Controller instance. This requires the backend configured with at least one linked Controller url:
@@ -39,28 +51,31 @@ PULP_CONNECTED_ANSIBLE_CONTROLLERS='["https://controller.example.com"]'
 
 All this really does is use the container info and the selected server URL to construct a link into the Controller UI, with the choice of containers prefilled by the shas.
 
+The action is available in EE list/header (using the latest tag), or for individual digests in the Images tag (using the first tag or digest if none).
+
 (My assumption would be that in AAP this would be removed from upstream, and hardcoded to use the local controller urls downstream.)
 
 
 #### Signing
 
-https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/container_signing/
-TODO wait for or follow AAH-1989
+Container signing is described in https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/container_signing/.
+Currently ansible-hub-ui is doing too much signing, see [AAH-1989](https://issues.redhat.com/browse/AAH-1989) for how it *should* work.
+
 
 #### Manage Tags
 
-TODO
+Container tags are just a `\w+` pointer to a digest (sha).
 
-#### Detail screens
+The Images tab shows all images in that container's repo, along with associated tags and allow adding/removing tags. 
+And image can have many tags, updating a tag via a sync / docker pull will only change the pushed / included tag, if a digest has other tags they will remain unchanged.
 
-TODO list
-Activity, Images, Image layers (by tag & digest)
 
 #### Multi-arch images
 
 Example: library/alpine from dockerhub
 
 TODO mention it should work if apis there but currently limited, one screen disabled while some functionality moved to the other.. details
+
 
 #### Misc
 
