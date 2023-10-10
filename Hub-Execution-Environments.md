@@ -74,9 +74,12 @@ And image can have many tags, updating a tag via a sync / docker pull will only 
 
 Example: library/alpine from dockerhub
 
-TODO mention it should work if apis there but currently limited, one screen disabled while some functionality moved to the other.. details
+Multi-arch images are special kinds of containers where the top level digest is not a real image, but an object mapping from architecture strings to actual image shas.
+
+The UI supports these in a limited way, the Image layers view won't work (but it should if the APIs support it now),
+but the Images view allows expanding these and following links to the individual architecure's Image layers.
 
 
 #### Misc
 
-TODO namespace optional - magic route suffix
+Since EEs can have namespaced names but don't have to, and we want the image name to be part of the URL in the UI, we're essentially having 2 sets of routes for every EE screen - `eeprefix/:namespace/:name/_contents/*` and `eeprefix/:name/_contents/*` (this only works because of that magic `_contents` - container names can't start with an underscore so it provides disambiguation).
