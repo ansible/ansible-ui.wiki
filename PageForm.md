@@ -30,7 +30,7 @@ SEE: [react-hook-form](https://react-hook-form.com)
   - 'test.0.firstName' ✅
   - 'test[0]firstName' ❌
 
-See [handling errors](https://github.com/ansible/ansible-ui/tree/main/framework/PageForm) inside PageForm.
+See [handling errors](https://github.com/ansible/ansible-ui/blob/main/framework/PageForm/README.md) inside PageForm.
 
 ### PageFormTextInput
 
