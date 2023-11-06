@@ -2,6 +2,7 @@ The [PageForm](./PageForm) is used to create forms for input by the user.
 
 PageForm and the input components wrap [PatternFly](https://www.patternfly.org) components using [react-hook-form](https://react-hook-form.com).
 
+
 ```tsx
 <PageLayout>
   <PageHeader />
@@ -28,6 +29,8 @@ SEE: [react-hook-form](https://react-hook-form.com)
 - `name` is using dot syntax only for typescript usage consistency, so bracket [] will not work for array form value.
   - 'test.0.firstName' ✅
   - 'test[0]firstName' ❌
+
+See [handling errors](https://github.com/ansible/ansible-ui/tree/main/framework/PageForm) inside PageForm.
 
 ### PageFormTextInput
 
