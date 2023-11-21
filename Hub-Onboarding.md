@@ -83,10 +83,10 @@ Have Python 3+, docker, git, node 18+. (Note: if you want to contribute to api/o
 clone everything under the same parent directory (well, oci-env needs to be side-by-side with galaxy_ng)
 git clone https://github.com/pulp/oci_env git clone https://github.com/ansible/galaxy_ng git clone https://github.com/ansible/ansible-hub-ui
 
-install oci-env command
+## install oci-env command
 cd oci_env pip3 install --break-system-packages --user --upgrade ./client/ cd oci-env (if the last oci-env didn't get found, you'll need ~/.local/bin/ added to your PATH (.bashrc or .bash_profile (or the zsh equivalents)))
 
-configure oci-env
+configure oci-env:
 cd oci_env
 cat >compose.env <<EOF
 
