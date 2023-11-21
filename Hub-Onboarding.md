@@ -64,11 +64,17 @@ galaxy = [galaxy.ansible.com](http://galaxy.ansible.com/) = community = standalo
 
 Automation Hub = crc = insights: a version of hub running on the [console.redhat.com](http://console.redhat.com/) platform, content is managed by a "partner engineering" group in redhat disables execution environements, user management different signing flow - user uploads signature different authentication token implementation
 
-("standalone"/"community"/"insights" are the names to keep in mind when running the right version of api & ui, see below) PAH is using an almost traditional lifcycle - users never use the code from the master branch, but master ocassionally gets forked into a stable-4.y branch, which then gets tagged and released as a stable PAH release. For a while after that, some fixes get backported to these branches when merged to master, subject to https://github.com/ansible/galaxy_ng/wiki/Backporting-Guidelines . For a version mapping, see
+("standalone"/"community"/"insights" are the names to keep in mind when running the right version of api & ui, see below) PAH is using an almost traditional lifcycle - users never use the code from the master branch, but master ocassionally gets forked into a stable-4.y branch, which then gets tagged and released as a stable PAH release. For a while after that, some fixes get backported to these branches when merged to master, subject to https://github.com/ansible/galaxy_ng/wiki/Backporting-Guidelines . 
 
-https://github.com/ansible/galaxy_ng/wiki/Galaxy-NG-Version-Matrix, for support dates also 
+For a version mapping, see
 
-https://access.redhat.com/support/policy/updates/ansible-automation-platform . crc is deployed from ansible-hub-ui master to stage-beta always, and to stage-stable when not paused before a prod deploy. prod-beta & prod-stable deploys happen during regular maintenance windows.
+https://github.com/ansible/galaxy_ng/wiki/Galaxy-NG-Version-Matrix, 
+
+for support dates also 
+
+https://access.redhat.com/support/policy/updates/ansible-automation-platform . 
+
+crc is deployed from ansible-hub-ui master to stage-beta always, and to stage-stable when not paused before a prod deploy. prod-beta & prod-stable deploys happen during regular maintenance windows.
 
 galaxy is deployed to [galaxy-dev.ansible.com](http://galaxy-dev.ansible.com/) and [galaxy-stage.ansible.com](http://galaxy-stage.ansible.com/) periodically; and to [galaxy.ansible.com](http://galaxy.ansible.com/) semi-periodically (consult jtanner or drodowic if you need to know more, but you'll see merged PRs on stage within a day and on prod within a week). For the purpose of ansible-ui, standalone & community are the relevant modes, see below for a shared setup.
 
