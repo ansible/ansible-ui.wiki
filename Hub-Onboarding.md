@@ -39,9 +39,13 @@ https://github.com/ansible/ansible-hub-ui/ ("old ui", but also the only ui actua
 https://github.com/ansible/ansible-ui/ (future ui, once we write it again) (https://github.com/RedHatInsights/chrome-service-backend/ (c.r.c menu definitions, you probably won't need this one))
 
 # backend: 
-https://github.com/ansible/galaxy_ng/ (the backend) https://github.com/pulp/oci_env/ (the container setup you need to run the backend) 
+https://github.com/ansible/galaxy_ng/ (the backend) https://github.com/pulp/oci_env/ (the container setup you need to run the backend)  
 
-https://github.com/pulp/pulpcore/, https://github.com/pulp/pulp_ansible/, https://github.com/pulp/pulp_container (you don't need any of these last 3, unless you start contributing to the backend)  
+https://github.com/pulp/pulpcore/, 
+
+https://github.com/pulp/pulp_ansible/, 
+
+https://github.com/pulp/pulp_container (you don't need any of these last 3, unless you start contributing to the backend)  
 
 Pulp is a python server that can serve as a repository for various kinds of packages (ansible collections & containers (aka ansible execution environments) in our case).
 
