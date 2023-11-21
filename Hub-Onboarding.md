@@ -116,16 +116,25 @@ https://issues.redhat.com/projects/AAH/issues In that project, you can identify 
 For the hub team as a whole, there's a Monday 11 EST/17 CET "AH Team Check-in", not sure if relevant, and a Wednesay 9:30/15:30 // 10/16 demo or refinement meeting .. the demos are probably relevant, but happen monthly. And we have a 10 EST/16 CET "UI meeting", I'd like to invite you there if you're ok with that. And now for the useful part.. 🙂
 
 # Setting up dev env
-Have Python 3+, docker, git, node 18+. (Note: if you want to contribute to api/old ui, you need to fork the repos and clone your fork instead (and use ssh, not https). We do not push to upstream repos. You'd also want to follow https://github.com/himdel/ansible-hub-ui/wiki/#prelude to set up commit signing.)
+Have Python 3+, docker, git, node 18+. (Note: if you want to contribute to api/old ui, you need to fork the repos and clone your fork instead (and use ssh, not https). We do not push to upstream repos. 
+
+You'd also want to follow https://github.com/himdel/ansible-hub-ui/wiki/#prelude to set up commit signing.)
 
 clone everything under the same parent directory (well, oci-env needs to be side-by-side with galaxy_ng)
-git clone https://github.com/pulp/oci_env git clone https://github.com/ansible/galaxy_ng git clone https://github.com/ansible/ansible-hub-ui
+
+git clone https://github.com/pulp/oci_env 
+
+git clone https://github.com/ansible/galaxy_ng 
+
+git clone https://github.com/ansible/ansible-hub-ui
 
 ## install oci-env command
 cd oci_env pip3 install --break-system-packages --user --upgrade ./client/ cd oci-env (if the last oci-env didn't get found, you'll need ~/.local/bin/ added to your PATH (.bashrc or .bash_profile (or the zsh equivalents)))
 
 configure oci-env:
+
 cd oci_env
+
 cat >compose.env <<EOF
 
 COMPOSE_PROJECT_NAME='oci_env-standalone' COMPOSE_PROFILE=galaxy_ng/base DEV_SOURCE_PATH=galaxy_ng
@@ -135,6 +144,7 @@ COMPOSE_BINARY=docker DJANGO_SUPERUSER_USERNAME=admin DJANGO_SUPERUSER_PASSWORD=
 PULP_GALAXY_REQUIRE_CONTENT_APPROVAL=false PULP_GALAXY_API_PATH_PREFIX='/api/automation-hub/'
 
 PULP_GALAXY_FEATURE_FLAGS__ai_deny_index=true
+
 PULP_GALAXY_ENABLE_LEGACY_ROLES=true
 
 PULP_CONNECTED_ANSIBLE_CONTROLLERS='["https://controller.example.com/"]'
@@ -146,9 +156,11 @@ EOF
 this configures oci-env to run galaxy in standalone mode with roles enabled and approval pipeline disabled. It's what I currently use, there are other options.
 
 run the backend
+
 oci-env compose build --no-cache oci-env compose up
 
 run the UI
+
 cd ansible-hub-ui npm install npm run start-standalone open http://localhost:8002/ Please remember to keep all 3 repos up to date. (edited)
 
 (https://redhat-internal.slack.com/archives/C0515RLSBQF/p1700014127493289) (also saved to https://hackmd.io/@himdel/Bkg9PsbV6)
@@ -159,13 +171,16 @@ Note that there may be some problems with MacOs.
 https://github.com/ansible/galaxykit
 
 Used as command line tool for simplyfication of API requests. For example:
+
 galaxykit -u admin -p admin collection upload [namespace] [name] [version-optional]
 can upload new collection.
 
 List the commands:
+
 galaxykit --help
 
 Particular command:
+
 galaxykit [command name] --help
 
 
