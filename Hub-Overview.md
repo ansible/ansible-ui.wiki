@@ -15,7 +15,7 @@ developing.
 
 ## Automation Content
 ### Namespaces
-### Collections (./Hub-Collections)
+### [Collections] (./Hub-Collections)
 ### [Execution Environments](./Hub-Execution-Environments)
 ### Signature Keys
 
