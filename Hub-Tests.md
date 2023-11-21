@@ -1,0 +1,21 @@
+# Rules for writing tests:
+
+Tests will run in parallel, we must expect messy database full of data that does not 
+“belong” to the current test, so we can not test sorting, paging and stuffs like that. We will have to search directly for items in tables.
+
+All items must have unique primary key - generated randomly with long enough number to avoid conflicts. Beware of prefix problems - if the generated string will be prefix of another string, it may cause problems because tests are looking usually for subtext. We may use some guid like generator, that guarantees fixed length of generated string. Random number generator generates variable length, which can cause substrings problem.
+
+Clean up items after tests (not bulk clean up, but only delete items that test created). Cleaning up can not be down in it, data must be cleaned in after section (possibly using galaxykit), we can not rely on cleaning in the end of the it.
+
+Use galaxykit to fill unnecessary data (and for cleanup). Use only UI operations once 
+and the rest will be done by galaxykit.
+
+Login should be using API call, not using manual UI login - manual login should be tested only 
+once.
+
+"It" sections should be able to run in parallel, so they can not rely on previous its and each randomly generated item name should be used only once in each test, so test "its" are isolated.
+
+Test server should be cleaning whole data from time to time, because we can not guarantee that there will not be any memory leaks (uncleaned data).
+
+Sporadic failures are failures that occur only sometimes and usualy on the CI in github. How to avoid them as much as possible? Those failures often are caused by timing issues. For example we expect some operation to be done, while it can take longer in CI and it fails. There are two basic ways how to sync operations. First is using intercept, which waits for the API call to be done. This is not best way, because between intercept and render can be some another time delay and page will not be fully rendered after intercept. Second way is to use test for element occurences. For example wait for alert that informs that operation is done. In the case of modals, the modal usually disappears without alert, so we need to test if error message occured, or the user is redirected to another page - so test if the modal dissapeared.
+ 
