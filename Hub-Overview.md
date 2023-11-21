@@ -5,7 +5,8 @@ This is the overview of hub project.
 # Developer guidelines
 ## [How to write tests](./Hub-Tests)
 ## [How to do error handling and loading status](./Hub-Error-Handling-and-loading-status) 
-# API
+## Content signing
+## API
 # Pages
 
 This is description of the pages with additional in depth info of how it is working in the background and what needs to be aware of when
