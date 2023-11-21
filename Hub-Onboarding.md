@@ -87,7 +87,8 @@ install oci-env command
 cd oci_env pip3 install --break-system-packages --user --upgrade ./client/ cd oci-env (if the last oci-env didn't get found, you'll need ~/.local/bin/ added to your PATH (.bashrc or .bash_profile (or the zsh equivalents)))
 
 configure oci-env
-cd oci_env cat >compose.env <<EOF
+cd oci_env
+cat >compose.env <<EOF
 
 COMPOSE_PROJECT_NAME='oci_env-standalone' COMPOSE_PROFILE=galaxy_ng/base DEV_SOURCE_PATH=galaxy_ng
 
