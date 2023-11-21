@@ -121,7 +121,11 @@ PULP_GALAXY_ENABLE_LEGACY_ROLES=true
 
 PULP_CONNECTED_ANSIBLE_CONTROLLERS='["https://controller.example.com/"]'
 
-PULP_CSRF_TRUSTED_ORIGINS='["http://localhost:8002/", "https://localhost:4102/"]' EOF this configures oci-env to run galaxy in standalone mode with roles enabled and approval pipeline disabled. It's what I currently use, there are other options.
+PULP_CSRF_TRUSTED_ORIGINS='["http://localhost:8002/", "https://localhost:4102/"]' 
+
+EOF 
+
+this configures oci-env to run galaxy in standalone mode with roles enabled and approval pipeline disabled. It's what I currently use, there are other options.
 
 run the backend
 oci-env compose build --no-cache oci-env compose up
