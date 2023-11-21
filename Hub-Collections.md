@@ -19,11 +19,15 @@ TODO
 # Collection actions
 
 Delete Collection from system                - deletes collections from every repository
+
 Delete Collection from repository            - deletes collection from one repository, may cause orphans records in db, because if the 
                                                collection is deleted from the system entirely, orphan cleanup will run eventualy, but until 
                                                that, no collection with the same name and namespace cant be uploaded.
+
 Delete Version from system or repository     - Those two operations are the same as above, but only deletes one version, not all versions.
+
 Sign entire collection or sign version       - Those two operations signs collection or version.
+
 Deprecate                                    - Marks entire collection as deprecated. Deprecated collection will not be shown in the 
                                                 collection list, but it will be shown in namespace detail - collection list, where it can be 
                                                 undeprecated. Deprecated collection still sits in its repository and the same collection in 
