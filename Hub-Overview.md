@@ -4,7 +4,7 @@ This is the overview of hub project.
 # [Useful links](./Hub-Useful-Links)
 # Developer guidelines
 ## [How to write tests](./Hub-Tests)
-## Hub HTTP Clients
+## [HUB HTTP Client - Task System](https://github.com/ansible/ansible-ui/blob/8c90c182da07f6b12697d5be2379c4dbb9d43049/frontend/hub/api/README.md)
 ## [How to do error handling and loading status](./Hub-Error-Handling-and-loading-status) 
 ## Content signing
 ## API
