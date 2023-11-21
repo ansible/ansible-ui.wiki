@@ -1,8 +1,9 @@
 # Page form
 
-Error handling in PageForm by Kersom. This is form specific handling of errors that belong to particular fields in form:
- 
-https://github.com/ansible/ansible-ui/blob/9ee9e0d4711c70987d5db583e45b30d03fa3ddcd/framework/PageForm/README.md
+
+The PageForm component helps manage forms across various projects like AWX, HUB, and EDA by using project-specific error adapters. These adapters are integrated into custom PageForm wrappers (like AwxPageForm, HubPageForm, EdaPageForm) to ensure standardized error handling. Developers can seamlessly integrate this feature into their projects by importing and using the appropriate wrapper tailored to their project's needs.
+
+[PageForm](https://github.com/ansible/ansible-ui/blob/9ee9e0d4711c70987d5db583e45b30d03fa3ddcd/framework/PageForm/README.md)
 
 # PageTable
 
