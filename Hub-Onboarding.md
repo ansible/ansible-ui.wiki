@@ -1,6 +1,6 @@
 Text From Martin (from Slack):
 
-#Slack Channels:
+# Slack Channels:
 [#aap-ui](https://redhat-internal.slack.com/archives/C027K1897U4) you already know this one, still the right channel for all work concerning the new ui (except for when you want to complain to/sync with our group :))
 
 [#ansible-galaxy-internal](https://redhat-internal.slack.com/archives/CBPKRHHG9) the main channel for the hub team as a whole, including pulp & cloud stakeholders, etc.; any coordination with API should probably happen there or in the next one
@@ -13,18 +13,18 @@ Text From Martin (from Slack):
 
 [#pulp](https://redhat-internal.slack.com/archives/C031713779N) even more backend folks
 
-#Documentation
+# Documentation
 https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/ (current, built from the galaxy_ng repo master branch on update) https://github.com/ansible/galaxy_ng/wiki (partly obsolete, parts still relevant) https://github.com/himdel/ansible-hub-ui/wiki/ (mostly related to old ui, still useful for some how to get X done questions) https://galaxy.ansible.com/api/v3/swagger-ui/ (closest you can get to api docs, currently broken, Jiri has a fix) https://github.com/ansible/ansible-ui/wiki/Hub-Overview (description of what some hub screens do, meant to help the conversion effort) (https://docs.pulpproject.org/ (pulp docs, for completeness))
 
-#Components
+# Components
 Historically, the project is a successor to original Ansible Galaxy, which was a python+angular app to serve as a public repository to index ansible roles and host ansible collections. That project is still available in read-only unauthenticated-only form on [old-galaxy.ansible.com](http://old-galaxy.ansible.com/), built from https://github.com/ansible/galaxy. That repo is NOT relevant anymore.
 
 Currently, the relevant repos are:
 
-#frontend: 
+# frontend: 
 https://github.com/ansible/ansible-hub-ui/ ("old ui", but also the only ui actually used by any users now) https://github.com/ansible/ansible-ui/ (future ui, once we write it again) (https://github.com/RedHatInsights/chrome-service-backend/ (c.r.c menu definitions, you probably won't need this one))
 
-#backend: 
+# backend: 
 https://github.com/ansible/galaxy_ng/ (the backend) https://github.com/pulp/oci_env/ (the container setup you need to run the backend) https://github.com/pulp/pulpcore/, https://github.com/pulp/pulp_ansible/, https://github.com/pulp/pulp_container (you don't need any of these last 3, unless you start contributing to the backend)
 
 Pulp is a python server that can serve as a repository for various kinds of packages (ansible collections & containers (aka ansible execution environments) in our case).
@@ -35,7 +35,7 @@ Some API endpoints use limit & offset, others page & page_size for pagination (o
 
 Also PATCH does not necessarily update just the fields you're sending. Beware :). For a list of all APIs the old ui is using, consult https://github.com/ansible/ansible-hub-ui/tree/master/src/api (if an api file mentions a commented-out method name, it means that method is used, but inherited unchanged from a base class); the expectations is to use the same APIs as the old ui in the new one (and it's my job to keep the old ui up to date enough for that to work :)), and indeed to provide mostly the same ui, following "the" new conventions.
 
-#Products
+# Products
 The galaxy_ng + ansible-hub-ui combo is currently built into 3 separate products with different life cycles.
 
 PAH = private automation hub = standalone: a version that customers/users can get running locally, and use as their own private self-hosted repositories also includes a standalone-ldap & standalone-keycloak variant - different forms of external auth, probably not relevant
@@ -50,7 +50,7 @@ https://github.com/ansible/galaxy_ng/wiki/Galaxy-NG-Version-Matrix, for support 
 
 galaxy is deployed to [galaxy-dev.ansible.com](http://galaxy-dev.ansible.com/) and [galaxy-stage.ansible.com](http://galaxy-stage.ansible.com/) periodically; and to [galaxy.ansible.com](http://galaxy.ansible.com/) semi-periodically (consult jtanner or drodowic if you need to know more, but you'll see merged PRs on stage within a day and on prod within a week). For the purpose of ansible-ui, standalone & community are the relevant modes, see below for a shared setup.
 
-#Content types
+# Content types
 Users can upload ansible collections, these live in namespaces and in repositories. The namespace is hardcoded in the collection, the repository can change.
 
 Repositories can be synchronized from other serves using a Remote. Uploaded collections are subject to an approval lifecycle: by default, a collection is uploaded to a "staging" repo, and not visible outside the "Approvals" screen, admins can use the approvals screen to approve or reject a collection, approved collections end up in the "published" repo, rejected in "rejected". Only "published" collections would be visible.
@@ -63,21 +63,21 @@ Users can also upload containers, aka execution environments. A container can be
 
 If you need to add data of some kind and not sure how, https://github.com/himdel/ansible-hub-ui/wiki/Getting-Data will help.
 
-#Settings, feature flags
+# Settings, feature flags
 Most differences between modes are not inherent to the mode, but set via settings or feature flags. (Technically, the set of feature flags is just another setting.)
 
 For a list of relevant setings and feature flags, see these.. https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/options/ https://github.com/ansible/ansible-hub-ui/blob/master/src/api/response-types/settings.ts https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/featureflags/ https://github.com/ansible/ansible-hub-ui/blob/master/src/api/response-types/feature-flags.ts
 
-#Team members
+# Team members
 Everybody working on the UI is here in hub-ui, feel free to reach out :), for API problems you may want to reach out to Bruno Rocha, James Tanner, Jiri Jerabek or Brian McLaughlin, possibly also David Newswanger who is mostly working on gateway now. The Hub manager is John Mitchell, with Harpreet managing the ansible ui effort, and Heather Smith & John Hardy as the various PMs.
 
-#Jira, issues
+# Jira, issues
 If you need to create an issue, the project is AAH - https://issues.redhat.com/projects/AAH/issues In that project, you can identify UI issues using a Component = UI search, and narrow down to new UI using a label = hub-new-ui. (And because Jira is Jira, the opposite search jql is component = ui and label != hub-new-ui or label IS NULL :)) AAP, ANSTRAT, AAHRFE are also possibly relevant.
 
-#Meetings
+# Meetings
 For the hub team as a whole, there's a Monday 11 EST/17 CET "AH Team Check-in", not sure if relevant, and a Wednesay 9:30/15:30 // 10/16 demo or refinement meeting .. the demos are probably relevant, but happen monthly. And we have a 10 EST/16 CET "UI meeting", I'd like to invite you there if you're ok with that. And now for the useful part.. 🙂
 
-#Setting up dev env
+# Setting up dev env
 Have Python 3+, docker, git, node 18+. (Note: if you want to contribute to api/old ui, you need to fork the repos and clone your fork instead (and use ssh, not https). We do not push to upstream repos. You'd also want to follow https://github.com/himdel/ansible-hub-ui/wiki/#prelude to set up commit signing.)
 
 clone everything under the same parent directory (well, oci-env needs to be side-by-side with galaxy_ng)
@@ -112,7 +112,7 @@ cd ansible-hub-ui npm install npm run start-standalone open http://localhost:800
 
 Note that there may be some problems with MacOs.
 
-#Galaxykit:
+# Galaxykit:
 https://github.com/ansible/galaxykit
 
 Used as command line tool for simplyfication of API requests. For example:
