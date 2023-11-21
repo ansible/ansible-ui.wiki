@@ -4,7 +4,7 @@ This is the overview of hub project.
 # [Useful links](./Hub-Useful-Links)
 # Developer guidelines
 ## [How to write tests](./Hub-Tests)
-## [How to do error handling](./Hub-Error-Handling) 
+## [How to do error handling and loading status](./Hub-Error-Handling-and-loading-status) 
 # API
 # Pages
 
