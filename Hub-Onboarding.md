@@ -66,7 +66,9 @@ Automation Hub = crc = insights: a version of hub running on the [console.redhat
 
 ("standalone"/"community"/"insights" are the names to keep in mind when running the right version of api & ui, see below) PAH is using an almost traditional lifcycle - users never use the code from the master branch, but master ocassionally gets forked into a stable-4.y branch, which then gets tagged and released as a stable PAH release. For a while after that, some fixes get backported to these branches when merged to master, subject to https://github.com/ansible/galaxy_ng/wiki/Backporting-Guidelines . For a version mapping, see
 
-https://github.com/ansible/galaxy_ng/wiki/Galaxy-NG-Version-Matrix, for support dates also https://access.redhat.com/support/policy/updates/ansible-automation-platform . crc is deployed from ansible-hub-ui master to stage-beta always, and to stage-stable when not paused before a prod deploy. prod-beta & prod-stable deploys happen during regular maintenance windows.
+https://github.com/ansible/galaxy_ng/wiki/Galaxy-NG-Version-Matrix, for support dates also 
+
+https://access.redhat.com/support/policy/updates/ansible-automation-platform . crc is deployed from ansible-hub-ui master to stage-beta always, and to stage-stable when not paused before a prod deploy. prod-beta & prod-stable deploys happen during regular maintenance windows.
 
 galaxy is deployed to [galaxy-dev.ansible.com](http://galaxy-dev.ansible.com/) and [galaxy-stage.ansible.com](http://galaxy-stage.ansible.com/) periodically; and to [galaxy.ansible.com](http://galaxy.ansible.com/) semi-periodically (consult jtanner or drodowic if you need to know more, but you'll see merged PRs on stage within a day and on prod within a week). For the purpose of ansible-ui, standalone & community are the relevant modes, see below for a shared setup.
 
@@ -86,13 +88,23 @@ If you need to add data of some kind and not sure how, https://github.com/himdel
 # Settings, feature flags
 Most differences between modes are not inherent to the mode, but set via settings or feature flags. (Technically, the set of feature flags is just another setting.)
 
-For a list of relevant setings and feature flags, see these.. https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/options/ https://github.com/ansible/ansible-hub-ui/blob/master/src/api/response-types/settings.ts https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/featureflags/ https://github.com/ansible/ansible-hub-ui/blob/master/src/api/response-types/feature-flags.ts
+For a list of relevant setings and feature flags, see these.. 
+
+https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/options/ 
+
+https://github.com/ansible/ansible-hub-ui/blob/master/src/api/response-types/settings.ts 
+
+https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/config/featureflags/ 
+
+https://github.com/ansible/ansible-hub-ui/blob/master/src/api/response-types/feature-flags.ts
 
 # Team members
 Everybody working on the UI is here in hub-ui, feel free to reach out :), for API problems you may want to reach out to Bruno Rocha, James Tanner, Jiri Jerabek or Brian McLaughlin, possibly also David Newswanger who is mostly working on gateway now. The Hub manager is John Mitchell, with Harpreet managing the ansible ui effort, and Heather Smith & John Hardy as the various PMs.
 
 # Jira, issues
-If you need to create an issue, the project is AAH - https://issues.redhat.com/projects/AAH/issues In that project, you can identify UI issues using a Component = UI search, and narrow down to new UI using a label = hub-new-ui. (And because Jira is Jira, the opposite search jql is component = ui and label != hub-new-ui or label IS NULL :)) AAP, ANSTRAT, AAHRFE are also possibly relevant.
+If you need to create an issue, the project is AAH - 
+
+https://issues.redhat.com/projects/AAH/issues In that project, you can identify UI issues using a Component = UI search, and narrow down to new UI using a label = hub-new-ui. (And because Jira is Jira, the opposite search jql is component = ui and label != hub-new-ui or label IS NULL :)) AAP, ANSTRAT, AAHRFE are also possibly relevant.
 
 # Meetings
 For the hub team as a whole, there's a Monday 11 EST/17 CET "AH Team Check-in", not sure if relevant, and a Wednesay 9:30/15:30 // 10/16 demo or refinement meeting .. the demos are probably relevant, but happen monthly. And we have a 10 EST/16 CET "UI meeting", I'd like to invite you there if you're ok with that. And now for the useful part.. 🙂
