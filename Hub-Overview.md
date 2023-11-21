@@ -1,7 +1,9 @@
 This is the overview of hub project.
 
 # [Onboarding](./Hub-Onboarding) 
-# [Useful links](./Hub-Useful-Links) 
+# [Useful links](./Hub-Useful-Links)
+# Developer guidelines
+## [How to write tests](./Hub-Tests) 
 # API
 # Pages
 
