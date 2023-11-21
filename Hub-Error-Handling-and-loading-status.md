@@ -12,7 +12,11 @@ PageTable component has build this functionality by itself (along with useHubVie
 
 It is recommended to use useGet instead of useGetRequest. useGetRequest should be use only in situation when useGet can not be used, for example when we are writing handler for some action and the action must load some additional data before doing POST (PATCH, PUT...).
 
-useGet reruns every time the URL changes. If the URL is empty, it does not run at all. It returns data (actual loaded data, or undefined if not loaded yet), error (error from API if occured), refresh (handler for refreshing data).
+The difference between to is that useGetRequest returns getRequest that can be used asynchronously, usualy in useEffect when something changes or in some action. On the other hand, useGet is hook that runs immidiately when it is called and store the result inside, so we dont need any useEffect or custom state handling of result.
+
+useGet reruns every time the URL changes. If the URL is empty, it does not run at all. This can be used in our advantage - if we need sequence of useGet that depends on each other, we pass empty URL to useGet when previous data are not loaded.
+
+useGet returns data (actual loaded data, or undefined if not loaded yet), error (error from API if occured), refresh (handler for refreshing data).
 
 We are using the result of useGet for error handling. Usage:
 
