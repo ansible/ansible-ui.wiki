@@ -14,18 +14,34 @@ Text From Martin (from Slack):
 [#pulp](https://redhat-internal.slack.com/archives/C031713779N) even more backend folks
 
 # Documentation
-https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/ (current, built from the galaxy_ng repo master branch on update) https://github.com/ansible/galaxy_ng/wiki (partly obsolete, parts still relevant) https://github.com/himdel/ansible-hub-ui/wiki/ (mostly related to old ui, still useful for some how to get X done questions) https://galaxy.ansible.com/api/v3/swagger-ui/ (closest you can get to api docs, currently broken, Jiri has a fix) https://github.com/ansible/ansible-ui/wiki/Hub-Overview (description of what some hub screens do, meant to help the conversion effort) (https://docs.pulpproject.org/ (pulp docs, for completeness))
+https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/ (current, built from the galaxy_ng repo master branch on update) 
+
+https://github.com/ansible/galaxy_ng/wiki (partly obsolete, parts still relevant) https://github.com/himdel/ansible-hub-ui/wiki/ (mostly related to old ui, still useful for some how to get X done questions) 
+
+https://galaxy.ansible.com/api/v3/swagger-ui/ (closest you can get to api docs, currently broken, Jiri has a fix) 
+
+https://github.com/ansible/ansible-ui/wiki/Hub-Overview (description of what some hub screens do, meant to help the conversion effort) 
+
+(https://docs.pulpproject.org/ (pulp docs, for completeness))
 
 # Components
-Historically, the project is a successor to original Ansible Galaxy, which was a python+angular app to serve as a public repository to index ansible roles and host ansible collections. That project is still available in read-only unauthenticated-only form on [old-galaxy.ansible.com](http://old-galaxy.ansible.com/), built from https://github.com/ansible/galaxy. That repo is NOT relevant anymore.
+Historically, the project is a successor to original Ansible Galaxy, which was a python+angular app to serve as a public repository to index ansible roles and host ansible collections. That project is still available in read-only unauthenticated-only form on 
+
+[old-galaxy.ansible.com](http://old-galaxy.ansible.com/), 
+
+built from https://github.com/ansible/galaxy. That repo is NOT relevant anymore.
 
 Currently, the relevant repos are:
 
 # frontend: 
-https://github.com/ansible/ansible-hub-ui/ ("old ui", but also the only ui actually used by any users now) https://github.com/ansible/ansible-ui/ (future ui, once we write it again) (https://github.com/RedHatInsights/chrome-service-backend/ (c.r.c menu definitions, you probably won't need this one))
+https://github.com/ansible/ansible-hub-ui/ ("old ui", but also the only ui actually used by any users now) 
+
+https://github.com/ansible/ansible-ui/ (future ui, once we write it again) (https://github.com/RedHatInsights/chrome-service-backend/ (c.r.c menu definitions, you probably won't need this one))
 
 # backend: 
-https://github.com/ansible/galaxy_ng/ (the backend) https://github.com/pulp/oci_env/ (the container setup you need to run the backend)   https://github.com/pulp/pulpcore/, https://github.com/pulp/pulp_ansible/, https://github.com/pulp/pulp_container (you don't need any of these last 3, unless you start contributing to the backend)  
+https://github.com/ansible/galaxy_ng/ (the backend) https://github.com/pulp/oci_env/ (the container setup you need to run the backend) 
+
+https://github.com/pulp/pulpcore/, https://github.com/pulp/pulp_ansible/, https://github.com/pulp/pulp_container (you don't need any of these last 3, unless you start contributing to the backend)  
 
 Pulp is a python server that can serve as a repository for various kinds of packages (ansible collections & containers (aka ansible execution environments) in our case).
 
