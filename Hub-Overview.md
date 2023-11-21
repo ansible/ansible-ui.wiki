@@ -1,6 +1,6 @@
 This is the overview of hub project.
 
-# [Onboarding](./Hub/Onboarding) 
+# [Onboarding](./Onboarding) 
 # API
 # Pages
 
