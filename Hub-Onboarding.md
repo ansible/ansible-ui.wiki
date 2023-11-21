@@ -106,4 +106,22 @@ oci-env compose build --no-cache oci-env compose up
 run the UI
 cd ansible-hub-ui npm install npm run start-standalone open http://localhost:8002/ Please remember to keep all 3 repos up to date. (edited)
 
-[3:08](https://redhat-internal.slack.com/archives/C0515RLSBQF/p1700014127493289) (also saved to https://hackmd.io/@himdel/Bkg9PsbV6)
+(https://redhat-internal.slack.com/archives/C0515RLSBQF/p1700014127493289) (also saved to https://hackmd.io/@himdel/Bkg9PsbV6)
+
+Galaxykit:
+https://github.com/ansible/galaxykit
+
+Used as command line tool for simplyfication of API requests. For example:
+galaxykit -u admin -p admin collection upload [namespace] [name] [version-optional]
+can upload new collection.
+
+List the commands:
+galaxykit --help
+
+Particular command:
+galaxykit [command name] --help
+
+Note that there may be some problems with MacOs.
+
+
+
