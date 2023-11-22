@@ -45,3 +45,7 @@ Task detail info can be sometimes used in alerts - for example when some long ta
 # Create long running task
 This may be useful, for example for testing of action Stop task. It can be done in [python remote console](Hub-console-connect-backend)
 
+Command for console is:
+
+Task.objects.create(state="running", name="iamrunning")
+
