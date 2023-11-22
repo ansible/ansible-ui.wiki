@@ -11,7 +11,18 @@ There are two simple ways how to upload collection. One is Upload Collection (ac
 Another simple way is using galaxykit -u admin -p admin collection upload <namespace> <name> <version-optional>
 But this will create empty collection.
 
-Collection dependencies are harder to upload (what are they, read below). You must first run backend in galaxy_ng folder, not from oci_env folder.  [Here is how you can do it](./Hub-run-in-galaxy-ng-folder)
+Collection dependencies are harder to upload (what are they, read below).
+Here are two ways one to do it. First is using GUI and second using command line (but that may not work anymore).
+
+## Upload collection with dependencies using GUI
+
+Find in galaxy.ansible.com some collection with dependencies. [For example](https://galaxy.ansible.com/ui/repo/published/ansible/posix/)
+
+You can then download any collection that is used by (or using another collections): [link](https://galaxy.ansible.com/ui/repo/published/ansible/posix/dependencies/)
+
+
+## Upload collection with dependencies using command line
+ You must first run backend in galaxy_ng folder, not from oci_env folder.  [Here is how you can do it](./Hub-run-in-galaxy-ng-folder)
 
 Then you can run command:
 
@@ -51,6 +62,8 @@ Copy version to repositories
 - Copies version to selected repositories.
 
 # Collection Detail
+
+## Tab Install
 
 
 
