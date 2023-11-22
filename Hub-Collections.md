@@ -14,6 +14,7 @@ But this will create empty collection.
 Collection dependencies are harder to upload (what are they, read below). You must first run backend in galaxy_ng folder, not from oci_env folder.  [Here is how you can do it](./Hub-run-in-galaxy-ng-folder)
 
 Then you can run command:
+
 ./compose exec api django-admin create-test-collections --strategy=faux --ns=1 --cols=6 --prefix=deptest
 
 This will fill the database with the collections wired with dependencies.
