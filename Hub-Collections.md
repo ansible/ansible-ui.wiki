@@ -67,6 +67,17 @@ Copy version to repositories
 
 ## Tab Install
 
+It can be used for downloading tarball, that contains content of the collection and it can be uploaded elsewhere.
+
+## Tab Dependencies
+
+It shows what dependencies collection needs. The ones that are in form of link are collections present in the system. Others are not present.
+
+It also shows what collections uses this collection as dependency. TODO - how this is computed?
+
+
+
+
 
 
 
