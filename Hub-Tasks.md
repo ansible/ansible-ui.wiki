@@ -49,3 +49,7 @@ Command for console is:
 
 Task.objects.create(state="running", name="iamrunning")
 
+Another way how to do it is for example from Kersom and Salma using UI:
+
+create a new remote, then create a new repository and connect it with the remote. Then sync it and it creates a sync task
+
