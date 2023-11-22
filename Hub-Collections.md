@@ -20,6 +20,8 @@ Find in galaxy.ansible.com some collection with dependencies. [For example](http
 
 You can then download any collection that is used by (or using another collections): [link](https://galaxy.ansible.com/ui/repo/published/ansible/posix/dependencies/)
 
+You can download tarball and upload into your local system.
+
 
 ## Upload collection with dependencies using command line
  You must first run backend in galaxy_ng folder, not from oci_env folder.  [Here is how you can do it](./Hub-run-in-galaxy-ng-folder)
