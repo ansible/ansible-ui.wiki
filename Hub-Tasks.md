@@ -41,3 +41,7 @@ UI is waiting for task but after some another repeated calls with delay for seve
 
 Tasks in UI can show user what tasks are currently queued in backend. It shows more info in task detail.
 Task detail info can be sometimes used in alerts - for example when some long task starts, user can notified with link to the running task.
+
+# Create long running task
+This may be useful, for example for testing of action Stop task. It can be done in [python remote console](Hub-console-connect-backend)
+
