@@ -35,7 +35,11 @@ This will fill the database with the collections wired with dependencies.
 
 # Versioning
 
-Collections can be also versioned. Both Collection and CollectionVersion are stored in pulp. Collection can contains multiple versions. Versions are grouped together by name, namespace and repository name. CollectionVersion object contains version and also contains variable is_highest. If true, that object is highest version of collection. So collection list show only highest version of each collection for each repository. So if collection is in multiple repositories, it will be there multiple times. 
+Collections can be also versioned. Both Collection and CollectionVersion are stored in pulp. Collection can contains multiple versions. Versions are grouped together by name, namespace and repository name. CollectionVersion object contains version and also contains variable is_highest. If true, that object is highest version of collection. So collection list show only highest version of each collection for each repository. So if collection is in multiple repositories, it will be there multiple times.
+
+This is all accesible from API:
+
+hubAPI`/v3/plugin/ansible/search/collection-versions` 
 
 Collection list shows highest versions of collections, approval list shows every collection version for each repository.
 
