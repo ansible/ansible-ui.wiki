@@ -37,7 +37,7 @@ This will fill the database with the collections wired with dependencies.
 
 Collections can be also versioned. Both Collection and CollectionVersion are stored in pulp. Collection can contains multiple versions. Versions are grouped together by name, namespace and repository name. 
 
-CollectionVersion object contains version and also contains variable is_highest. If true, that object is highest version of collection. So collection list show only highest version of each collection for each repository. So if collection is in multiple repositories, it will be there multiple times.
+CollectionVersion object contains version and also contains variable is_highest. If true, that object is highest version of collection. So collection list show only highest version of each collection for each repository. So if collection is in multiple repositories, it will be there multiple times - but it will have the same pulp_href, because pulp will store it as single object for better memory management, since this will be object with the same content. Because of this, we must identify collection version keys in table by name, namespace and repository name, not by pulp_href.
 
 This is all accesible from API:
 
