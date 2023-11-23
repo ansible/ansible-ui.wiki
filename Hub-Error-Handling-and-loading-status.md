@@ -44,6 +44,8 @@ Actions in forms or in PageTable are covered by try catch in the framework itsel
 Those will arise usually in modals. Its recomended to use useGet here. For actions, they must have try catch coverage and manual error handling - for example using error state and displaying the error in the modal.
 
 Loading can be implemented using button - isLoading:
+
+```
  <Button
           key="select"
           variant="primary"
@@ -54,7 +56,7 @@ Loading can be implemented using button - isLoading:
           isDisabled={selectedRepositories.length == 0}
           isLoading={isLoading}
   >
-
+```
 
 
 
