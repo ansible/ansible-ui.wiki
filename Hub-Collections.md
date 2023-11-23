@@ -80,7 +80,7 @@ It can be used for downloading tarball, that contains content of the collection 
 
 It shows what dependencies collection needs. The ones that are in form of link are collections present in the system. Others are not present.
 
-It also shows what collections uses this collection as dependency. TODO - how this is computed?
+It also shows what collections uses this collection as dependency. But this is computed from database in actual system. So other collections will not be displayed here, in contrary to dependencies that collection has - those are displayed all, even if they are not in the system.
 
 
 
