@@ -17,11 +17,9 @@ user: admin
 
 password: password
 
-Its because CI is running against galaxy server, which has different settings. You dont need to do anything to be able to run tests in CI, however, for local environment, set the env variable. In Shell, type:
+Its because CI is running against galaxy server, which has different settings. You dont need to do anything to be able to run tests in CI, however, for local environment, set the env variable. In Shell, where you are running tests, type:
 
 export HUB_PASSWORD='admin'
-
-
 
 # Rules for writing tests:
 
