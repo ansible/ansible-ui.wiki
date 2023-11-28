@@ -1,3 +1,28 @@
+# How to make tests running
+
+There may be problems with login. Note that tests must run in CI and they must also run in local environment, so we can check if they work
+before they are pushed to CI.
+
+Login uses environment variables HUB_USERNAME and HUB_PASSWORD.
+
+In local:
+
+user: admin
+
+password: admin
+
+In CI:
+
+user: admin
+
+password: password
+
+Its because CI is running against galaxy server, which has different settings. You dont need to do anything to be able to run tests in CI, however, for local environment, set the env variable. In Shell, type:
+
+export HUB_PASSWORD='admin'
+
+
+
 # Rules for writing tests:
 
 Tests will run in parallel, we must expect messy database full of data that does not 
