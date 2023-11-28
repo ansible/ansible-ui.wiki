@@ -21,6 +21,10 @@ Its because CI is running against galaxy server, which has different settings. Y
 
 export HUB_PASSWORD='admin'
 
+npm run e2e:hub
+
+This is described in readme.
+
 # Rules for writing tests:
 
 Tests will run in parallel, we must expect messy database full of data that does not 
