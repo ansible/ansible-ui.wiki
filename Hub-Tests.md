@@ -5,13 +5,13 @@ before they are pushed to CI.
 
 Login uses environment variables HUB_USERNAME and HUB_PASSWORD.
 
-In local:
+In local, admin has:
 
 user: admin
 
 password: admin
 
-In CI:
+In CI, admin has:
 
 user: admin
 
