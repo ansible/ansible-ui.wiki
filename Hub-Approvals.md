@@ -48,3 +48,8 @@ User will select to what repositories (with pipeline Approved) she wants to appr
 
 TODO - question - what happens when user selects repository to approve, while collection is already in that repository (which may happen).
 If it does not fail, we can allow approval as batch operation, otherwise, approval with multiple Approval repositories have to be only single operation. Approval with single Approval repo can be always batch operation.
+
+# Signing
+
+Signing is described here in depth:
+https://github.com/ansible/galaxy_ng/blob/master/docs/config/collection_signing.md
