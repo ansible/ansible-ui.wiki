@@ -22,3 +22,23 @@ The traditional flow only used 3+2 repos: `staging` -> `published` | `rejected`.
 Since 2.4+, users can also create custom repositories; assign them a pipeline setting (`staging`, `approved`, none) to allow for custom upload/approval targets (+ a modal to chose, when there are options); copy collections between repositories, remove from repositories, etc.
 
 The underlying pulp repository concept is also used in Execution Environments, but each EE gets its own repository and they are not visible in the UI.
+
+
+#### Repository URLs (`getRepoURL`)
+
+Right now `getRepoURL` special-cases `published` to just return the server URL without the repository parts, which is a reasonable default for now. 
+
+How it should actually work..
+
+URLs for **pulling**
+
+* if the repository is literally `published`, return the api base path (ie `http://host/api/galaxy/`)
+  * *except* on c.r.c where we'd include content/published since AAH-2335 (though only on the token page, not namespaces ... there's a chance we can remove that exception, or base it on IS_INSIGHTS instead of the screen)
+* for any other repository, return the distribution base path (ie `http://host/api/galaxy/content/foobar/`)
+
+URLs for **pushing**
+
+* if the repository is a `pipeline:approved` it has to go through the approval process, return the api base path
+* if the repository is a `pipeline:staging` it has to go through the process, but the repo is a valid place to start the process, return the distribution base path
+* if the repository is a `pipeline:rejected`, there is no reason to push there, return nothing (or go with api base path if it makes more sense than nothing)
+* any other repository, we push there directly, use the distribution base path (but also add an object permission check for that repo before displaying it)
