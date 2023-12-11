@@ -9,7 +9,7 @@ This is the overview of hub project.
 ## [How to do error handling and loading status](./Hub-Error-Handling-and-loading-status) 
 ## [Run console connected to backend](./Hub-console-connect-backend)
 ## Content signing
-## API
+## [API](./Hub-api)
 # Pages
 
 This is description of the pages with additional in depth info of how it is working in the background and what needs to be aware of when
