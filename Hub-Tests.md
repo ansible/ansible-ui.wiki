@@ -3,25 +3,25 @@
 There may be problems with login. Note that tests must run in CI and they must also run in local environment, so we can check if they work
 before they are pushed to CI.
 
-Login uses environment variables HUB_USERNAME and HUB_PASSWORD.
+Login uses environment variables `HUB_USERNAME` and `HUB_PASSWORD`.
 
 In local, admin has:
 
-user: admin
-
-password: admin
+user: `admin`  
+password: `admin`
 
 In CI, admin has:
 
-user: admin
+user: `admin`  
+password: `password`
 
-password: password
+Its because CI is running against galaxy server, which has different settings. You don't need to do anything to be able to run tests in CI, however, for local environment, set the env variable. In shell, where you are running tests, type:
 
-Its because CI is running against galaxy server, which has different settings. You dont need to do anything to be able to run tests in CI, however, for local environment, set the env variable. In Shell, where you are running tests, type:
-
+```
 export HUB_PASSWORD='admin'
 
 npm run e2e:hub
+```
 
 This is described in readme.
 
