@@ -32,6 +32,22 @@ Tests will run in parallel, we must expect messy database full of data that does
 
 All items must have unique primary key - generated randomly with long enough number to avoid conflicts. Beware of prefix problems - if the generated string will be prefix of another string, it may cause problems because tests are looking usually for subtext. We may use some guid like generator, that guarantees fixed length of generated string. Random number generator generates variable length, which can cause substrings problem.
 
+So:
+in before:
+cy.galaxykit('collection remove collection1');
+
+Then in test:
+cy.galaxykit('collection upload collection1');
+
+will not work because even if collection1 is removed before test run, the same test may run in parallel and upload collection1, then second test will run and collection1 will fail to be uploaded saying that collection1 already exist.
+
+So you need to do something like this:
+const collection = 'e2e_test_' + randomName();
+cy.galaxykit(`collection upload ${collection}`);
+
+Every object in the database has to be created this way, collections, namespaces, repositories, remotes, execution environments. Everything.
+We can only rely on things that are present in database as default, which is for example published repository, staging and rejected repository. So we can upload collections to published if they are unique every upload.
+
 Clean up items after tests (not bulk clean up, but only delete items that test created). Cleaning up can not be down in it, data must be cleaned in after section (possibly using galaxykit), we can not rely on cleaning in the end of the it.
 
 Use galaxykit to fill unnecessary data (and for cleanup). Use only UI operations once 
