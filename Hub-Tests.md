@@ -45,4 +45,8 @@ once.
 Test server should be cleaning whole data from time to time, because we can not guarantee that there will not be any memory leaks (uncleaned data).
 
 Sporadic failures are failures that occur only sometimes and usualy on the CI in github. How to avoid them as much as possible? Those failures often are caused by timing issues. For example we expect some operation to be done, while it can take longer in CI and it fails. There are two basic ways how to sync operations. First is using intercept, which waits for the API call to be done. This is not best way, because between intercept and render can be some another time delay and page will not be fully rendered after intercept. Second way is to use test for element occurences. For example wait for alert that informs that operation is done. In the case of modals, the modal usually disappears without alert, so we need to test if error message occured, or the user is redirected to another page - so test if the modal dissapeared.
+
+# Synchronization
+This is EXTREMELY IMPORTANT. It is described in task system:
+### [Tasks](./Hub-Tasks) 
  
