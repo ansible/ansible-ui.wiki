@@ -46,6 +46,19 @@ Without sync, the collection will try to upload to namespace that not exist yet.
 to be task wait all. The exception is group of independent modify operation - for example creating several collections. In that case, task
 wait all in the end is enough. 
 
+examples:
+
+cy.galaxykit('namespace create namespace1');
+cy.galaxykit('task wait all');
+cy.galaxykit('collection upload namespace1 collection1');
+cy.galaxykit('collection upload namespace1 collection2');
+cy.galaxykit('collection upload namespace1 collection3');
+cy.galaxykit('task wait all');
+
+We can also use this task wait all to better synchronize UI operations, if the synchronization is missing in the app. But the application
+should notify user that the task is running or completed. If it is however clearly not doing that, its necessary that test should wait for task.
+
+
 # Tasks in UI
 
 Tasks in UI can show user what tasks are currently queued in backend. It shows more info in task detail.
