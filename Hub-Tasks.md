@@ -37,6 +37,15 @@ Result can be:
 
 UI is waiting for task but after some another repeated calls with delay for several seconds, API returns state: "completed" with some addional information and we know that now, the operation is finished.
 
+# Synchronization in tests
+There is galaxykit command:
+task wait all
+
+This will get the task queue and if its empty, it will continue, otherwise it will wait until its empty. This can be very useful in tests. Every galaxykit operation that modifies something returns when the task is queued, but not completed yet. So we need to sync using task wait all, because some galaxykit operations are dependent on each other. For example - create namespace, upload collection using this namespace.
+Without sync, the collection will try to upload to namespace that not exist yet. So after every galaxykit modify operation, there has
+to be task wait all. The exception is group of independent modify operation - for example creating several collections. In that case, task
+wait all in the end is enough. 
+
 # Tasks in UI
 
 Tasks in UI can show user what tasks are currently queued in backend. It shows more info in task detail.
