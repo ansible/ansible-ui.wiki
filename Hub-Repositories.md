@@ -6,7 +6,7 @@ Repositories exist to group ansible collections; unlike namespaces, the reposito
 
 Most interactions with a repository are really interactions with the latest repository version of that repository. A repository may have multiple versions, these are immutable, so any change to the repo creates a new version. Depending on the repository config, 0 to all previous versions can be retained. The UI allows limited inspection of previous versions in the repository detail Versions tab.
 
-A collection may also be in 0 repositories: when a collection version gets removed, it may still be referenced in a previous repo version. (Most list APIs filter these out.) The artifact itself will exist even after the last repo version stops referencing it, until regular orphan cleanup happens after at least 24 hrs. (`oci-env exec pulp orphan cleanup --protection-time 0`)
+A collection may also be in 0 repositories: when a collection version gets removed, it may still be referenced in a previous repo version. (Most list APIs filter these out.) The artifact itself will exist even after the last repo version stops referencing it, until regular orphan cleanup happens after at least 24 hrs. (`oci-env exec pulp orphan cleanup --protection-time 0`; or `curl -k -u admin:password -X POST https://HOST/api/galaxy/pulp/api/v3/orphans/cleanup/`)
 
 In pulp, a repository may have zero to many distributions, and an optional remote.
 
