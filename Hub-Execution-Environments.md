@@ -16,10 +16,10 @@ Adding locals can only be done using podman/docker:
 
 |podman|docker|
 |-|-|
-|`podman login localhost:5001 --tls-verify=false`|`docker login localhost:5001`|
+|`podman login localhost:55001 --tls-verify=false`|`docker login localhost:55001`|
 |`podman pull docker.io/library/alpine`|`docker pull alpine`|
-|`podman image tag alpine localhost:5001/alpine:latest`|`docker image tag alpine localhost:5001/alpine:latest`|
-|`podman push localhost:5001/alpine:latest --tls-verify=false`|`docker push localhost:5001/alpine:latest`|
+|`podman image tag alpine localhost:55001/alpine:latest`|`docker image tag alpine localhost:55001/alpine:latest`|
+|`podman push localhost:55001/alpine:latest --tls-verify=false`|`docker push localhost:55001/alpine:latest`|
 
 on dev, this needs `/v2/` and `/extensions/v2/` proxied to oci-env if you're talking to webpack.
 
